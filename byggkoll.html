@@ -1,0 +1,2109 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>ByggKoll</title>
+<meta name="apple-mobile-web-app-title" content="ByggKoll">
+<meta name="application-name" content="ByggKoll">
+<meta name="theme-color" content="#000000">
+<link rel="apple-touch-icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwJSIgeTE9IjAlIiB4Mj0iMTAwJSIgeTI9IjEwMCUiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdHlsZT0ic3RvcC1jb2xvcjojMGQxYTBkIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3R5bGU9InN0b3AtY29sb3I6IzBhMTIwYSIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iZ3JlZW4iIHgxPSIwJSIgeTE9IjAlIiB4Mj0iMTAwJSIgeTI9IjEwMCUiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdHlsZT0ic3RvcC1jb2xvcjojNGNkOTY0Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3R5bGU9InN0b3AtY29sb3I6IzJkYjg0YSIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPCEtLSBCYWNrZ3JvdW5kIC0tPgogIDxyZWN0IHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiByeD0iMTEwIiBmaWxsPSJ1cmwoI2JnKSIvPgogIDwhLS0gU3VidGxlIGdyaWQgbGluZXMgLS0+CiAgPGxpbmUgeDE9IjAiIHkxPSIzNDAiIHgyPSI1MTIiIHkyPSIzNDAiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwwLjA0KSIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPGxpbmUgeDE9IjAiIHkxPSIzODAiIHgyPSI1MTIiIHkyPSIzODAiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwwLjAzKSIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPCEtLSBCdWlsZGluZyBzaWxob3VldHRlIC0tPgogIDxyZWN0IHg9IjgwIiB5PSIyODAiIHdpZHRoPSI3MCIgaGVpZ2h0PSIxMjAiIHJ4PSI0IiBmaWxsPSJyZ2JhKDQ4LDIwOSw4OCwwLjA4KSIvPgogIDxyZWN0IHg9IjE2MCIgeT0iMjQwIiB3aWR0aD0iNTUiIGhlaWdodD0iMTYwIiByeD0iNCIgZmlsbD0icmdiYSg0OCwyMDksODgsMC4wNikiLz4KICA8cmVjdCB4PSIzNjAiIHk9IjI2MCIgd2lkdGg9IjcwIiBoZWlnaHQ9IjE0MCIgcng9IjQiIGZpbGw9InJnYmEoNDgsMjA5LDg4LDAuMDcpIi8+CiAgPCEtLSBHIGxldHRlcm1hcmsgLS0+CiAgPHBhdGggZD0iTTI1NiAxMDAgQzE4MCAxMDAgMTIwIDE2MCAxMjAgMjM2IEMxMjAgMzEyIDE4MCAzNzIgMjU2IDM3MiBDMjk4IDM3MiAzMzYgMzU0IDM2MiAzMjUgTDM2MiAyMzYgTDI0OCAyMzYgTDI0OCAyNzggTDMxNiAyNzggTDMxNiAzMDggQzMwMCAzMjAgMjc5IDMyOCAyNTYgMzI4IEMyMDQgMzI4IDE2NCAyODggMTY0IDIzNiBDMTY0IDE4NCAyMDQgMTQ0IDI1NiAxNDQgQzI4MiAxNDQgMzA2IDE1NCAzMjIgMTcyIEwzNTQgMTQwIEMzMzAgMTE0IDI5NSAxMDAgMjU2IDEwMFoiIGZpbGw9InVybCgjZ3JlZW4pIi8+CiAgPCEtLSBHcmVlbiBhY2NlbnQgbGluZSBhdCBib3R0b20gLS0+CiAgPHJlY3QgeD0iNjAiIHk9IjQ0MCIgd2lkdGg9IjM5MiIgaGVpZ2h0PSI0IiByeD0iMiIgZmlsbD0icmdiYSg0OCwyMDksODgsMC4zKSIvPgo8L3N2Zz4=">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+:root{
+  --bg:#000;
+  --c1:#111113;--c2:#1c1c1f;--c3:#28282c;--c4:#363639;
+  --sep:rgba(255,255,255,0.08);
+  --green:#34c759;--blue:#007aff;--red:#ff3b30;
+  --gold:#ffd60a;--orange:#ff9500;--purple:#af52de;--teal:#5ac8fa;--indigo:#5856d6;
+  --t1:#ffffff;--t2:rgba(235,235,245,0.55);--t3:rgba(235,235,245,0.25);--t4:rgba(235,235,245,0.12);
+  --radius:14px;--radius-sm:10px;--radius-lg:20px;
+}
+html,body{background:var(--bg);color:var(--t1);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",sans-serif;min-height:100vh;-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%}
+
+/* PAGES */
+.page{display:none;min-height:100vh;padding-bottom:90px}
+.page.active{display:block}
+
+/* NAVBAR */
+.navbar{position:fixed;bottom:0;left:0;right:0;z-index:999;padding:0 0 calc(4px + env(safe-area-inset-bottom))}
+.navbar-inner{display:flex;background:rgba(22,22,26,.92);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border-top:1px solid var(--sep);padding:8px 0 4px}
+.nav-btn{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;background:none;border:none;color:var(--t3);font-size:10px;font-weight:600;font-family:inherit;cursor:pointer;padding:2px 0;letter-spacing:.3px;transition:color .2s}
+.nav-btn.active{color:var(--blue)}
+.nav-btn.active .nav-icon svg{stroke:var(--blue)}
+.nav-icon{width:28px;height:28px;display:flex;align-items:center;justify-content:center}
+.nav-icon svg{stroke:var(--t3);transition:stroke .2s}
+
+/* HEADER */
+.header{padding:calc(52px + env(safe-area-inset-top)) 20px 14px;position:sticky;top:0;z-index:100;background:rgba(0,0,0,.82);backdrop-filter:blur(32px);-webkit-backdrop-filter:blur(32px);border-bottom:1px solid rgba(255,255,255,.06)}
+.header h1{font-size:30px;font-weight:700;letter-spacing:-.5px;line-height:1.1}
+.header-row{display:flex;justify-content:space-between;align-items:center}
+.header-sub{font-size:13px;color:var(--t3);margin-top:3px}
+.back-btn{display:flex;align-items:center;gap:4px;background:none;border:none;color:var(--blue);font-size:17px;cursor:pointer;padding:0;font-family:inherit;font-weight:400;padding-bottom:10px}
+.saved-dot{width:7px;height:7px;background:var(--green);border-radius:50%;opacity:0;transition:opacity .3s;flex-shrink:0}
+.saved-dot.show{opacity:1}
+
+/* CONTENT */
+.content{padding:16px}
+.sec-title{font-size:12px;font-weight:700;color:var(--t3);text-transform:uppercase;letter-spacing:.6px;margin-bottom:8px;padding:0 2px}
+
+/* CARDS */
+.card{background:var(--c1);border-radius:var(--radius);overflow:hidden;margin-bottom:12px;border:1px solid var(--sep)}
+
+/* LIST ROWS */
+.list-row{display:flex;align-items:center;padding:13px 16px;border-bottom:1px solid var(--sep);min-height:48px;gap:12px}
+.list-row:last-child{border-bottom:none}
+.list-row.tap{cursor:pointer}
+.list-row.tap:active{background:var(--c2)}
+.row-lbl{font-size:17px;color:var(--t1);flex:1;line-height:1.3}
+.row-sub{font-size:13px;color:var(--t3);margin-top:2px}
+.row-val{font-size:15px;color:var(--t2);font-weight:500;text-align:right}
+
+/* INPUTS */
+.inp-row{display:flex;align-items:center;padding:0 16px;border-bottom:1px solid var(--sep);min-height:54px;gap:12px}
+.inp-row:last-child{border-bottom:none}
+.inp-lbl{font-size:15px;color:var(--t2);min-width:130px;flex-shrink:0;line-height:1.4}
+.inp-lbl small{display:block;font-size:11px;color:var(--t3);margin-top:1px}
+.inp-row input,.inp-row select{flex:1;background:none;border:none;color:var(--t1);font-size:17px;font-family:inherit;text-align:right;outline:none;padding:14px 0;min-width:0;-webkit-appearance:none}
+.inp-row input::placeholder{color:var(--t4)}
+.inp-note{font-size:12px;color:var(--t3);padding:10px 16px 12px;line-height:1.5;border-top:1px solid var(--sep)}
+
+/* BUTTONS */
+.btn{display:block;width:100%;padding:15px;font-size:17px;font-weight:600;font-family:inherit;border:none;border-radius:var(--radius);cursor:pointer;margin-bottom:10px;letter-spacing:-.1px;transition:opacity .15s}
+.btn:last-child{margin-bottom:0}
+.btn:active{opacity:.75}
+.btn-green{background:var(--green);color:#000}
+.btn-blue{background:var(--blue);color:#fff}
+.btn-gray{background:var(--c2);color:var(--t1);border:1px solid var(--sep)}
+.btn-orange{background:rgba(255,149,0,.15);color:var(--orange);border:1px solid rgba(255,149,0,.2)}
+.btn-red{background:rgba(255,59,48,.1);color:var(--red);border:1px solid rgba(255,59,48,.15)}
+.btn-2col{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px}
+
+/* HERO CARD */
+.hero{background:linear-gradient(145deg,#0a0e1a,#0d1530);border-radius:var(--radius-lg);padding:24px;margin-bottom:16px;position:relative;overflow:hidden;border:1px solid rgba(0,122,255,.2)}
+.hero-glow{position:absolute;top:-40px;right:-40px;width:160px;height:160px;background:radial-gradient(circle,rgba(0,122,255,.2) 0%,transparent 70%);pointer-events:none}
+.hero-lbl{font-size:12px;font-weight:600;color:rgba(255,255,255,.4);letter-spacing:.5px;text-transform:uppercase;margin-bottom:8px}
+.hero-val{font-size:48px;font-weight:800;letter-spacing:-2.5px;line-height:1;margin-bottom:6px;color:#fff}
+.hero-sub{font-size:13px;color:rgba(255,255,255,.4);margin-bottom:14px}
+.hero-chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{font-size:11px;font-weight:700;padding:4px 10px;border-radius:20px;letter-spacing:.2px}
+
+/* STATS */
+.stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
+.stat{background:var(--c1);border-radius:var(--radius);padding:15px;border:1px solid var(--sep)}
+.stat.wide{grid-column:span 2;background:rgba(0,122,255,.07);border-color:rgba(0,122,255,.18)}
+.stat-lbl{font-size:11px;font-weight:700;color:var(--t3);text-transform:uppercase;letter-spacing:.5px;margin-bottom:6px}
+.stat-val{font-size:21px;font-weight:700;letter-spacing:-.3px}
+.stat-sub{font-size:12px;color:var(--t3);margin-top:3px}
+
+/* VAT TOGGLE */
+.vat-pill{display:inline-flex;background:var(--c2);border-radius:20px;padding:2px;margin-bottom:14px;border:1px solid var(--sep)}
+.vat-btn{background:none;border:none;color:var(--t3);padding:7px 18px;font-size:14px;font-weight:600;font-family:inherit;cursor:pointer;border-radius:18px;transition:all .2s}
+.vat-btn.active{background:var(--blue);color:#fff}
+
+/* SEGMENTS */
+.segment{display:flex;background:var(--c2);border-radius:var(--radius-sm);padding:3px;gap:2px;margin-bottom:16px;overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--sep)}
+.segment::-webkit-scrollbar{display:none}
+.seg-btn{flex:0 0 auto;background:none;border:none;color:var(--t3);padding:9px 14px;font-size:13px;font-weight:600;font-family:inherit;cursor:pointer;border-radius:8px;white-space:nowrap;transition:all .2s}
+.seg-btn.active{background:var(--c3);color:var(--t1)}
+
+/* PROGRESS */
+.prog-row{display:flex;justify-content:space-between;margin-bottom:6px}
+.prog-lbl{font-size:13px;color:var(--t2);font-weight:500}
+.prog-pct{font-size:13px;font-weight:700;color:var(--green)}
+.progress{height:4px;background:rgba(255,255,255,.06);border-radius:2px;overflow:hidden;margin-bottom:16px}
+.progress-fill{height:100%;border-radius:2px;background:linear-gradient(90deg,var(--blue),var(--green))}
+
+/* ENTRIES */
+.entry{background:var(--c1);border-radius:var(--radius);padding:14px;margin-bottom:8px;display:flex;align-items:flex-start;gap:10px;border:1px solid var(--sep)}
+.entry.faded{opacity:.3}
+.entry.unpaid{border-left:3px solid var(--red)}
+.entry-body{flex:1;min-width:0}
+.entry-title{font-size:16px;font-weight:600;margin-bottom:2px;letter-spacing:-.1px}
+.entry-sub{font-size:13px;color:var(--t3);margin-top:1px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.entry-tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:7px}
+.tag{font-size:10px;font-weight:700;padding:3px 8px;border-radius:8px;letter-spacing:.2px}
+.tag-blue{background:rgba(0,122,255,.15);color:#4da3ff}
+.tag-orange{background:rgba(255,149,0,.12);color:var(--orange)}
+.tag-purple{background:rgba(175,82,222,.12);color:var(--purple)}
+.tag-green{background:rgba(52,199,89,.12);color:var(--green)}
+.tag-gold{background:rgba(255,214,10,.1);color:var(--gold)}
+.tag-red{background:rgba(255,59,48,.1);color:var(--red)}
+.tag-teal{background:rgba(90,200,250,.1);color:var(--teal)}
+.entry-right{text-align:right;flex-shrink:0}
+.entry-amt{font-size:16px;font-weight:700;letter-spacing:-.3px}
+.entry-sub2{font-size:11px;color:var(--t3);margin-top:2px}
+.entry-btns{display:flex;flex-direction:column;gap:4px;flex-shrink:0}
+.ebtn{background:var(--c3);border:none;border-radius:8px;color:var(--t2);font-size:11px;font-weight:700;padding:6px 10px;cursor:pointer;font-family:inherit;white-space:nowrap;letter-spacing:.2px;transition:all .15s}
+.ebtn:active{opacity:.7}
+.ebtn.ok{background:rgba(52,199,89,.15);color:var(--green)}
+.ebtn.edit{background:rgba(0,122,255,.15);color:var(--blue)}
+.ebtn.del{background:rgba(255,59,48,.1);color:var(--red)}
+.sec-total{display:flex;justify-content:space-between;align-items:baseline;padding:11px 0;border-top:1px solid var(--sep);margin-top:4px}
+.sec-total-lbl{font-size:12px;font-weight:700;color:var(--t3);text-transform:uppercase;letter-spacing:.5px}
+.sec-total-val{font-size:16px;font-weight:700}
+
+/* ROT BOX */
+.rot-box{background:rgba(0,122,255,.06);border:1px solid rgba(0,122,255,.18);border-radius:var(--radius);padding:16px;margin-bottom:12px}
+.rot-title{font-size:11px;font-weight:700;color:rgba(0,122,255,.6);text-transform:uppercase;letter-spacing:.6px;margin-bottom:12px}
+.rot-row{display:flex;justify-content:space-between;align-items:baseline;padding:7px 0;border-top:1px solid rgba(0,122,255,.08)}
+.rot-row:first-of-type{border-top:none}
+.rot-key{font-size:14px;color:var(--t3)}
+.rot-val{font-size:14px;font-weight:700;color:#4da3ff}
+
+/* QUICK LOG */
+.log-box{border-radius:var(--radius-lg);padding:20px;margin-bottom:12px;border:1px solid var(--sep)}
+.log-box-green{background:linear-gradient(145deg,#0c1a0c,#081208)}
+.log-box-title{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;margin-bottom:14px}
+.qfields{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
+.qfield{background:rgba(255,255,255,.05);border-radius:10px;padding:12px 14px;border:1px solid var(--sep)}
+.qfield label{display:block;font-size:10px;font-weight:700;color:var(--t3);text-transform:uppercase;letter-spacing:.5px;margin-bottom:5px}
+.qfield input,.qfield select{width:100%;background:none;border:none;color:var(--t1);font-size:18px;font-weight:600;font-family:inherit;outline:none;-webkit-appearance:none}
+.qfield input::placeholder{color:var(--t4);font-weight:400;font-size:16px}
+.qfield.full{grid-column:span 2}
+.qlog-btn{width:100%;border:none;border-radius:var(--radius);padding:15px;font-size:17px;font-weight:700;font-family:inherit;cursor:pointer;letter-spacing:-.1px}
+.qlog-btn:active{opacity:.8}
+
+/* CHECKBOX */
+.check-row{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.04);border-radius:10px;padding:13px 14px;margin-bottom:8px;cursor:pointer;border:1px solid var(--sep)}
+.check-box{width:22px;height:22px;border-radius:6px;border:2px solid var(--t3);display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:all .2s}
+.check-box.checked{background:var(--green);border-color:var(--green)}
+.check-box.checked::after{content:'';width:5px;height:9px;border:2px solid #000;border-top:none;border-left:none;transform:rotate(45deg);margin-top:-2px}
+.check-lbl{font-size:15px;font-weight:600;flex:1}
+.check-sub{font-size:12px;color:var(--t3);margin-top:1px}
+
+/* PILL BUTTON */
+.pill-btn{display:inline-flex;align-items:center;gap:8px;background:rgba(0,122,255,.12);border:1px solid rgba(0,122,255,.25);border-radius:22px;padding:9px 16px;cursor:pointer;margin-bottom:16px}
+.pill-text{font-size:14px;font-weight:600;color:var(--blue)}
+
+/* PROJECT CARDS */
+.proj-card{background:var(--c1);border-radius:var(--radius-lg);padding:20px;margin-bottom:10px;cursor:pointer;border:1px solid var(--sep);transition:all .15s;position:relative;overflow:hidden}
+.proj-card:active{background:var(--c2)}
+.proj-badge{display:inline-block;font-size:10px;font-weight:800;padding:3px 8px;border-radius:6px;letter-spacing:.5px;text-transform:uppercase;margin-bottom:8px}
+.proj-name{font-size:20px;font-weight:700;letter-spacing:-.3px;margin-bottom:3px}
+.proj-addr{font-size:13px;color:var(--t3);margin-bottom:14px}
+.proj-amount{font-size:34px;font-weight:800;letter-spacing:-1.5px;color:var(--blue);margin-bottom:2px}
+.proj-amount-sub{font-size:12px;color:var(--t3);margin-bottom:12px}
+.prog-mini{height:3px;background:rgba(255,255,255,.06);border-radius:2px;overflow:hidden;margin-top:12px}
+.prog-mini-fill{height:100%;border-radius:2px;background:linear-gradient(90deg,var(--blue),var(--green))}
+
+/* SHEETS */
+.sheet-bg{display:none;position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:500;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.sheet-bg.open{display:block}
+.sheet{position:fixed;bottom:0;left:0;right:0;background:var(--c2);border-radius:24px 24px 0 0;padding:0 0 calc(24px + env(safe-area-inset-bottom));z-index:501;max-height:92vh;overflow-y:auto;transform:translateY(110%);transition:transform .32s cubic-bezier(.4,0,.2,1);border-top:1px solid var(--sep)}
+.sheet.open{transform:translateY(0)}
+.sh-handle{width:36px;height:4px;background:var(--c4);border-radius:2px;margin:12px auto 0}
+.sh-hdr{display:flex;justify-content:space-between;align-items:center;padding:16px 20px 12px}
+.sh-title{font-size:20px;font-weight:700;letter-spacing:-.3px}
+.sh-close{background:var(--c3);border:none;color:var(--t2);font-size:15px;width:30px;height:30px;border-radius:50%;cursor:pointer;font-family:inherit;font-weight:700;display:flex;align-items:center;justify-content:center}
+.sh-body{padding:0 16px}
+.sh-card{background:var(--c3);border-radius:var(--radius);overflow:hidden;margin-bottom:14px;border:1px solid var(--sep)}
+.sh-row{display:flex;align-items:center;padding:0 16px;border-bottom:1px solid var(--sep);min-height:52px;gap:12px}
+.sh-row:last-child{border-bottom:none}
+.sh-lbl{font-size:15px;color:var(--t2);min-width:100px;flex-shrink:0}
+.sh-row input,.sh-row select{flex:1;background:none;border:none;color:var(--t1);font-size:17px;font-family:inherit;text-align:right;outline:none;padding:14px 0;min-width:0;-webkit-appearance:none}
+.sh-row input::placeholder{color:var(--t4)}
+
+/* SPLIT CARD */
+.split-card{background:var(--c3);border-radius:var(--radius);overflow:hidden;margin-bottom:14px;border:1px solid var(--sep)}
+.split-hdr{font-size:12px;font-weight:700;color:var(--t3);text-transform:uppercase;letter-spacing:.5px;padding:12px 16px;border-bottom:1px solid var(--sep)}
+.split-row{display:flex;align-items:center;gap:12px;padding:13px 16px;border-bottom:1px solid var(--sep)}
+.split-row:last-child{border-bottom:none}
+.split-icon{width:26px;text-align:center;flex-shrink:0}
+.split-name{font-size:15px;font-weight:600}
+.split-note{font-size:12px;color:var(--t3)}
+.split-in{width:110px;flex-shrink:0;background:rgba(255,255,255,.06);border:1px solid var(--sep);border-radius:8px;color:var(--t1);padding:8px 10px;font-size:16px;font-family:inherit;text-align:right;outline:none}
+.split-total{display:flex;justify-content:space-between;align-items:center;padding:13px 16px;background:rgba(255,255,255,.02)}
+
+/* PICKER */
+.picker-item{display:flex;align-items:center;gap:12px;padding:14px 16px;border-bottom:1px solid var(--sep);cursor:pointer}
+.picker-item:last-child{border-bottom:none}
+.picker-item:active{background:var(--c3)}
+.picker-dot{width:10px;height:10px;border-radius:50%;background:var(--c4);flex-shrink:0}
+.picker-dot.sel{background:var(--blue)}
+
+/* SEND OPTIONS */
+.send-opt{display:flex;align-items:center;gap:14px;background:var(--c1);border-radius:var(--radius);padding:16px;margin-bottom:8px;cursor:pointer;border:1px solid var(--sep);transition:background .1s}
+.send-opt:active{background:var(--c2)}
+.send-icon{width:48px;height:48px;border-radius:12px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.send-opt-arrow{color:var(--t3);flex-shrink:0}
+
+/* BOXES */
+.info-box{background:rgba(0,122,255,.07);border:1px solid rgba(0,122,255,.18);border-radius:10px;padding:12px 14px;font-size:13px;color:var(--t2);line-height:1.5;margin-bottom:12px}
+.warn-box{background:rgba(255,59,48,.07);border:1px solid rgba(255,59,48,.18);border-radius:10px;padding:12px 14px;font-size:13px;color:var(--red);line-height:1.5;margin-bottom:12px}
+.success-box{background:rgba(52,199,89,.07);border:1px solid rgba(52,199,89,.18);border-radius:10px;padding:12px 14px;font-size:13px;color:var(--green);line-height:1.5;margin-bottom:12px}
+
+.err-msg{font-size:13px;color:var(--red);min-height:18px;margin-bottom:8px}
+.hidden{display:none!important}
+</style>
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="page-login" class="page active" style="display:flex;flex-direction:column;justify-content:flex-end;min-height:100vh;position:relative;overflow:hidden">
+  <div style="position:absolute;inset:0;background:linear-gradient(160deg,#0a0f0a,#0d1a10 40%,#060d08)"></div>
+  <svg style="position:absolute;inset:0;width:100%;height:100%;opacity:.6" viewBox="0 0 400 700" preserveAspectRatio="xMidYMid slice">
+    <defs><radialGradient id="rg1" cx="85%" cy="17%" r="45%"><stop offset="0%" stop-color="#30d158" stop-opacity=".15"/><stop offset="100%" stop-color="#30d158" stop-opacity="0"/></radialGradient></defs>
+    <rect width="400" height="700" fill="url(#rg1)"/>
+    <circle cx="340" cy="120" r="180" fill="none" stroke="rgba(48,209,88,.1)" stroke-width="1"/>
+    <circle cx="340" cy="120" r="120" fill="none" stroke="rgba(48,209,88,.08)" stroke-width="1"/>
+    <circle cx="340" cy="120" r="60" fill="rgba(48,209,88,.04)" stroke="rgba(48,209,88,.12)" stroke-width="1"/>
+    <rect x="30" y="280" width="80" height="120" rx="4" fill="none" stroke="rgba(48,209,88,.08)" stroke-width="1"/>
+    <rect x="120" y="250" width="60" height="150" rx="4" fill="none" stroke="rgba(48,209,88,.06)" stroke-width="1"/>
+    <rect x="190" y="300" width="70" height="100" rx="4" fill="none" stroke="rgba(48,209,88,.08)" stroke-width="1"/>
+    <line x1="0" y1="400" x2="400" y2="400" stroke="rgba(255,255,255,.03)" stroke-width="1"/>
+    <circle cx="40" cy="580" r="50" fill="none" stroke="rgba(10,132,255,.08)" stroke-width="1"/>
+  </svg>
+  <div style="position:absolute;top:0;left:0;right:0;padding:60px 28px 0;z-index:1">
+    <div style="font-size:11px;letter-spacing:5px;color:rgba(48,209,88,.5);text-transform:uppercase;margin-bottom:20px">Gertsson Bygg &amp; Design AB</div>
+    <div style="font-size:54px;font-weight:800;letter-spacing:-2px;line-height:1;color:#fff">Bygg<span style="color:#30d158">Koll</span></div>
+    <div style="font-size:16px;color:rgba(255,255,255,.35);margin-top:14px;line-height:1.6">Projekthantering for hantverkare.</div>
+  </div>
+  <div style="position:relative;z-index:1;padding:28px 20px calc(44px + env(safe-area-inset-bottom))">
+    <div style="background:rgba(28,28,30,.9);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:24px;margin-bottom:14px">
+      <div style="font-size:12px;font-weight:700;color:rgba(255,255,255,.3);letter-spacing:1px;margin-bottom:12px;text-transform:uppercase">Losenord</div>
+      <input type="password" id="pw-input" placeholder="Ange losenord" autocomplete="current-password" onkeydown="if(event.key==='Enter'){checkPW()}" style="width:100%;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);border-radius:12px;color:#fff;padding:16px 18px;font-size:20px;font-family:inherit;outline:none;letter-spacing:4px">
+      <div id="pw-err" style="font-size:13px;color:#ff453a;min-height:18px;margin-top:10px;text-align:center"></div>
+    </div>
+    <button onclick="checkPW()" style="width:100%;background:#30d158;border:none;color:#000;font-size:17px;font-weight:800;font-family:inherit;padding:18px;border-radius:14px;cursor:pointer;box-shadow:0 4px 20px rgba(48,209,88,.3)">Logga in</button>
+    <div style="font-size:12px;color:rgba(255,255,255,.18);text-align:center;margin-top:14px">Sessionen sparas permanent</div>
+  </div>
+</div>
+
+<!-- LOGGA -->
+<div id="page-log" class="page">
+  <div class="header">
+    <div class="header-row">
+      <div><h1>Logga</h1><div id="log-date" style="font-size:13px;color:var(--t3);margin-top:3px"></div></div>
+      <div class="saved-dot" id="dot1"></div>
+    </div>
+  </div>
+  <div class="content">
+    <div class="pill-btn" id="log-pill" onclick="openPicker('log')">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+      <span class="pill-text" id="log-pill-name">Valj projekt</span>
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="rgba(10,132,255,0.6)" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+    </div>
+
+    <!-- TIMMAR -->
+    <div class="log-box log-box-green">
+      <div class="log-box-title" style="color:rgba(48,209,88,.7)">Logga timmar</div>
+      <div class="qfields">
+        <div class="qfield"><label>Datum</label><input type="date" id="ql-date"></div>
+        <div class="qfield"><label>Timmar</label><input type="number" id="ql-hrs" step="0.5" min="0.5" placeholder="8"></div>
+        <div class="qfield"><label>Vem</label><input type="text" id="ql-who" placeholder="Namn"></div>
+        <div class="qfield"><label>Vad</label><input type="text" id="ql-what" placeholder="Arbete"></div>
+        <div class="qfield full"><label>Typ</label>
+          <select id="ql-type">
+            <option value="arbete">ROT-berattigat arbete</option>
+            <option value="ovrigt">Ovrigt (ej ROT)</option>
+          </select>
+        </div>
+      </div>
+        <!-- KORNING -->
+      <div id="bil-check-row" class="check-row" onclick="toggleBilCheck()">
+        <div class="check-box" id="bil-checkbox"></div>
+        <div style="flex:1">
+          <div class="check-lbl">Korning idag</div>
+          <div class="check-sub" id="bil-check-sub">Tryck for att lagga till</div>
+        </div>
+        <div id="bil-check-amount" style="font-size:14px;font-weight:700;color:var(--orange);display:none"></div>
+      </div>
+      <div id="bil-inline" class="hidden" style="margin-top:6px">
+        <div style="background:rgba(255,149,0,.06);border:1px solid rgba(255,149,0,.15);border-radius:12px;padding:14px">
+          <div id="mil-suggest" style="margin-bottom:10px;display:none"></div>
+          <div class="qfields">
+            <div class="qfield" style="border:1px solid rgba(255,149,0,.15)">
+              <label>Mil</label>
+              <input type="number" id="ql-mil" step="0.1" min="0" placeholder="0" oninput="updateMilPrev()">
+            </div>
+            <div class="qfield" style="border:1px solid rgba(255,149,0,.15)">
+              <label>Fast belopp ex</label>
+              <input type="number" id="ql-bilamt" min="0" placeholder="0" oninput="updateMilPrev()">
+            </div>
+          </div>
+          <div id="mil-prev" style="font-size:13px;color:var(--orange);line-height:1.5"></div>
+        </div>
+      </div>
+      <div class="err-msg" id="ql-err"></div>
+      <button class="qlog-btn" id="ql-btn" onclick="quickLog()" style="background:var(--green);color:#000">+ Logga timmar</button>
+    </div>
+
+
+    <!-- SENASTE -->
+    <div id="recent-sec" class="hidden">
+      <div class="sec-title">Senaste timmar</div>
+      <div id="recent-list"></div>
+    </div>
+    <div id="bil-recent-sec" class="hidden">
+      <div class="sec-title">Senaste korningar</div>
+      <div id="bil-recent-list"></div>
+    </div>
+  </div>
+  <div class="navbar" id="nav1"><div class="navbar-inner" id="nav1-inner"></div></div>
+</div>
+
+<!-- PROJEKT -->
+<div id="page-proj" class="page">
+  <div class="header">
+    <div class="header-row">
+      <h1>Projekt</h1>
+      <button onclick="openSheet('sh-newproj')" style="background:var(--blue);border:none;color:#fff;font-size:15px;font-weight:600;font-family:inherit;padding:8px 18px;border-radius:20px;cursor:pointer">+ Nytt</button>
+    </div>
+  </div>
+  <div class="content" id="proj-list"></div>
+  <div class="navbar" id="nav2"><div class="navbar-inner" id="nav2-inner"></div></div>
+</div>
+
+<!-- SKICKA -->
+<div id="page-send" class="page">
+  <div class="header"><h1>Skicka</h1></div>
+  <div class="content">
+    <div class="sec-title">Valj projekt</div>
+    <div class="pill-btn" id="send-pill" onclick="openPicker('send')" style="margin-bottom:20px">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+      <span class="pill-text" id="send-pill-name">Valj projekt</span>
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="rgba(10,132,255,0.6)" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+    </div>
+    <div class="sec-title">Skicka rapport</div>
+    <div class="send-opt" onclick="doReport('pending')">
+      <div class="send-icon" style="background:rgba(255,214,10,.1)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+      <div style="flex:1"><div style="font-size:16px;font-weight:600;margin-bottom:2px">Att fakturera</div><div style="font-size:13px;color:var(--t2)">Ej fakturerade rader</div></div>
+      <div class="send-opt-arrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="9 18 15 12 9 6"/></svg></div>
+    </div>
+    <div class="send-opt" onclick="doReport('all')">
+      <div class="send-icon" style="background:rgba(10,132,255,.1)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div>
+      <div style="flex:1"><div style="font-size:16px;font-weight:600;margin-bottom:2px">Hela projektet</div><div style="font-size:13px;color:var(--t2)">Alla rader fran start</div></div>
+      <div class="send-opt-arrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="9 18 15 12 9 6"/></svg></div>
+    </div>
+    <div class="send-opt" onclick="doReport('invoiced')">
+      <div class="send-icon" style="background:rgba(48,209,88,.08)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></div>
+      <div style="flex:1"><div style="font-size:16px;font-weight:600;margin-bottom:2px">Fakturerat</div><div style="font-size:13px;color:var(--t2)">Redan fakturerade rader</div></div>
+      <div class="send-opt-arrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="9 18 15 12 9 6"/></svg></div>
+    </div>
+    <div class="send-opt" onclick="doPDF()">
+      <div class="send-icon" style="background:rgba(255,159,10,.1)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg></div>
+      <div style="flex:1"><div style="font-size:16px;font-weight:600;margin-bottom:2px">PDF-faktura</div><div style="font-size:13px;color:var(--t2)">Spara eller skriv ut</div></div>
+      <div class="send-opt-arrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="9 18 15 12 9 6"/></svg></div>
+    </div>
+    <div style="height:14px"></div>
+    <div class="warn-box hidden" id="send-warn"></div>
+    <div class="sec-title">Status</div>
+    <div class="card">
+      <div class="list-row"><span class="row-lbl">Fakturerat</span><span class="row-val" id="send-inv" style="color:var(--green)">-</span></div>
+      <div class="list-row"><span class="row-lbl">Att fakturera</span><span class="row-val" id="send-pend" style="color:var(--gold)">-</span></div>
+    </div>
+    <button class="btn btn-gray" onclick="markAllInvoiced()">Markera allt fakturerat</button>
+    <div style="height:20px"></div>
+    <div class="sec-title">Sakerhetskopiering</div>
+    <div class="info-box">Exportera din data regelbudet sa att du aldrig forlorar nagot om telefonen strular eller webbhistoriken rensas.</div>
+    <button class="btn btn-blue" onclick="exportData()">Exportera backup</button>
+    <button class="btn btn-gray" onclick="importData()">Importera backup</button>
+  </div>
+  <div class="navbar" id="nav3"><div class="navbar-inner" id="nav3-inner"></div></div>
+</div>
+
+<!-- PROJEKTDETALJ -->
+<div id="page-detail" class="page">
+  <div class="header">
+    <button class="back-btn" onclick="goBack()">&#8592; Projekt</button>
+    <div class="header-row">
+      <div><h1 id="det-name" style="font-size:22px"></h1><div id="det-sub" style="font-size:13px;color:var(--t3);margin-top:2px"></div></div>
+      <div class="saved-dot" id="dot3"></div>
+    </div>
+  </div>
+  <div class="content">
+    <!-- HERO -->
+    <div class="hero">
+      <div class="hero-lbl">Kunden betalar efter ROT</div>
+      <div class="hero-val" id="det-after">0 kr</div>
+      <div class="hero-sub" id="det-after-sub">ink moms</div>
+      <div class="hero-chips">
+        <span class="chip" id="det-chip-tot" style="background:rgba(10,132,255,.2);color:var(--blue)"></span>
+        <span class="chip" id="det-chip-rot" style="background:rgba(90,200,250,.15);color:var(--teal)"></span>
+        <span class="chip" id="det-chip-pct" style="background:rgba(48,209,88,.12);color:var(--green)"></span>
+      </div>
+    </div>
+
+    <!-- PROGRESS -->
+    <div class="prog-row"><span class="prog-lbl">Fakturerat</span><span class="prog-pct" id="det-pct">0%</span></div>
+    <div class="progress"><div class="progress-fill" id="det-bar" style="width:0%"></div></div>
+
+    <!-- VAT -->
+    <div class="vat-pill">
+      <button class="vat-btn" id="vat-ex" onclick="setVat('ex')">Ex moms</button>
+      <button class="vat-btn active" id="vat-ink" onclick="setVat('ink')">Ink moms</button>
+    </div>
+
+    <!-- SEGMENTS -->
+    <div class="segment">
+      <button class="seg-btn active" onclick="showSeg(0,this)">Tid</button>
+      <button class="seg-btn" onclick="showSeg(1,this)">UE-fakturor</button>
+      <button class="seg-btn" onclick="showSeg(2,this)">Material &amp; Bil</button>
+      <button class="seg-btn" onclick="showSeg(3,this)">Oversikt</button>
+      <button class="seg-btn" onclick="showSeg(4,this)">Installningar</button>
+    </div>
+
+    <!-- SEG 0: TID -->
+    <div id="seg0">
+      <div class="info-box" style="margin-bottom:12px">Logga nya timmar via <b style="color:var(--t1)">Logga</b>-fliken i menyn nedanfor.</div>
+      <div id="hours-list"></div>
+    </div>
+
+    <!-- SEG 1: UE -->
+    <div id="seg1" class="hidden">
+      <div class="info-box">UE-fakturor delas upp i arbete (ROT-berattigat), material och bilersattning. Ange belopp exklusive moms.</div>
+      <button class="btn btn-green" onclick="openSheet('sh-u')" style="margin-bottom:12px">+ Lagg till UE-faktura</button>
+      <div id="ue-list"></div>
+    </div>
+
+    <!-- SEG 2: MATERIAL & BIL -->
+    <div id="seg2" class="hidden">
+      <div class="sec-title">Eget material</div>
+      <div class="info-box">Ange inkommande kostnad exklusive moms. Paslag laggs pa enligt installningar.</div>
+      <div id="mat-list"></div>
+      <button class="btn btn-green" onclick="openSheet('sh-m')" style="margin-bottom:20px">+ Lagg till material</button>
+      <div class="sec-title">Bilersattning</div>
+      <div id="bil-list"></div>
+      <button class="btn btn-green" onclick="openSheet('sh-b')">+ Lagg till korning</button>
+    </div>
+
+    <!-- SEG 3: OVERSIKT -->
+    <div id="seg3" class="hidden">
+      <div class="stat-grid">
+        <div class="stat"><div class="stat-lbl">Timmar</div><div class="stat-val" id="ov-hrs"></div><div class="stat-sub" id="ov-hrs-s"></div></div>
+        <div class="stat"><div class="stat-lbl" style="color:var(--orange)">UE</div><div class="stat-val" id="ov-ue" style="color:var(--orange)"></div></div>
+        <div class="stat"><div class="stat-lbl" style="color:var(--green)">Material</div><div class="stat-val" id="ov-mat" style="color:var(--green)"></div></div>
+        <div class="stat"><div class="stat-lbl" style="color:var(--teal)">Bil &amp; Servicebil</div><div class="stat-val" id="ov-bil" style="color:var(--teal)"></div></div>
+        <div class="stat wide"><div class="stat-lbl" style="color:var(--blue)">Totalt</div><div class="stat-val" id="ov-tot" style="color:var(--blue);font-size:24px"></div><div class="stat-sub" id="ov-tot-s"></div></div>
+        <div class="stat wide" id="fastpris-stat-box" style="display:none"></div>
+      </div>
+      <div class="rot-box">
+        <div class="rot-title">ROT-avdrag (beraknas pa ink moms)</div>
+        <div class="rot-row"><span class="rot-key">Arbetskostnad ink moms</span><span class="rot-val" id="ov-rw"></span></div>
+        <div class="rot-row"><span class="rot-key">ROT 30%</span><span class="rot-val" id="ov-rc"></span></div>
+        <div class="rot-row"><span class="rot-key" id="ov-p1n">Person 1</span><span class="rot-val" id="ov-p1v"></span></div>
+        <div class="rot-row"><span class="rot-key" id="ov-p2n">Person 2</span><span class="rot-val" id="ov-p2v"></span></div>
+        <div class="rot-row" style="border-top:1px solid rgba(10,132,255,.2);margin-top:4px;padding-top:8px"><span class="rot-key" style="color:var(--t1);font-weight:600">Kunden betalar</span><span class="rot-val" style="font-size:18px;color:var(--t1)" id="ov-after"></span></div>
+      </div>
+      <div id="workers-sec">
+        <div class="sec-title">Timmar per person</div>
+        <div class="card" id="workers-list"></div>
+      </div>
+    </div>
+
+    <!-- SEG 4: INSTALLNINGAR -->
+    <div id="seg4" class="hidden">
+      <div class="info-box">Installningarna galler bara detta projekt. Varje projekt kan ha egna priser och villkor.</div>
+      <div class="sec-title">Projekttyp</div>
+      <div class="card" style="margin-bottom:4px">
+        <div class="inp-row">
+          <span class="inp-lbl">Typ</span>
+          <select id="cfg-typ" onchange="saveCfg()" style="flex:1;background:none;border:none;color:var(--t1);font-size:17px;font-family:inherit;text-align:right;outline:none;padding:14px 0;-webkit-appearance:none">
+            <option value="lopande">Lopande rakning</option>
+            <option value="fastpris">Fastpris</option>
+          </select>
+        </div>
+        <div class="inp-row" id="fastpris-row" style="display:none">
+          <span class="inp-lbl">Fastpris ink moms</span>
+          <input type="number" id="cfg-fastpris" placeholder="0" oninput="saveCfg()">
+        </div>
+        <div class="inp-row" id="offert-row" style="display:none">
+          <span class="inp-lbl">Offertbelopp ex moms</span>
+          <input type="number" id="cfg-offert" placeholder="0" oninput="saveCfg()">
+        </div>
+      </div>
+      <div id="fastpris-note" class="hidden warn-box">Fastprisjobb: du ser hur mycket du tjänar eller forlolar mot fast priset i oversikten.</div>
+      <div class="sec-title" style="margin-top:8px">Prissattning</div>
+      <div class="card" style="margin-bottom:4px">
+        <div class="inp-row">
+          <span class="inp-lbl">Timpris<br><span style="font-size:11px;color:var(--t3);font-weight:400">exklusive moms</span></span>
+          <input type="number" id="cfg-rate" oninput="saveCfg()">
+        </div>
+        <div class="inp-row">
+          <span class="inp-lbl">Momssats<br><span style="font-size:11px;color:var(--t3);font-weight:400">laggs pa timpriset</span></span>
+          <select id="cfg-vat" onchange="saveCfg()" style="flex:1;background:none;border:none;color:var(--t1);font-size:17px;font-family:inherit;text-align:right;outline:none;padding:14px 0;-webkit-appearance:none">
+            <option value="0">Ingen moms (0%)</option>
+            <option value="25">25% moms</option>
+            <option value="12">12% moms</option>
+          </select>
+        </div>
+        <div class="inp-row">
+          <span class="inp-lbl">Paslag UE %<br><span style="font-size:11px;color:var(--t3);font-weight:400">laggs pa UE-kostnader</span></span>
+          <input type="number" id="cfg-mue" min="0" oninput="saveCfg()">
+        </div>
+        <div class="inp-row">
+          <span class="inp-lbl">Paslag material %<br><span style="font-size:11px;color:var(--t3);font-weight:400">laggs pa materialkostnad</span></span>
+          <input type="number" id="cfg-mmat" min="0" oninput="saveCfg()">
+        </div>
+      </div>
+      <div class="inp-note">Timpris anges alltid exklusive moms. Momsen laggs pa automatiskt vid berakning.</div>
+
+      <div class="sec-title" style="margin-top:16px">Bilersattning</div>
+      <div class="card" style="margin-bottom:4px">
+        <div class="inp-row">
+          <span class="inp-lbl">Kr per mil<br><span style="font-size:11px;color:var(--t3);font-weight:400">ex moms, standard</span></span>
+          <input type="number" id="cfg-milrate" min="0" placeholder="25" oninput="saveCfg()">
+        </div>
+        <div class="inp-row">
+          <span class="inp-lbl">Servicebil kr/dag<br><span style="font-size:11px;color:var(--t3);font-weight:400">ex moms, fast kostnad</span></span>
+          <input type="number" id="cfg-sbil" min="0" placeholder="0" oninput="saveCfg()">
+        </div>
+      </div>
+      <div class="inp-note">Bilersattning anges exklusive moms och faktureras till kunden pa toppen av arbetskostnaden. Servicebil raknas per dag med aktivitet i projektet.</div>
+
+      <div class="sec-title" style="margin-top:16px">Kund &amp; Faktura</div>
+      <div class="card" style="margin-bottom:16px">
+        <div class="inp-row"><span class="inp-lbl">Kundens e-post</span><input type="email" id="cfg-email" oninput="saveCfg()" style="font-size:15px"></div>
+        <div class="inp-row"><span class="inp-lbl">Org.nr</span><input type="text" id="cfg-orgnr" oninput="saveCfg()" style="font-size:15px"></div>
+      </div>
+
+      <div class="sec-title">ROT-avdrag</div>
+      <div class="info-box">ROT beraknas alltid pa ink moms-priset for arbete. Ange personnummer och andelar nedan.</div>
+      <div class="card" style="margin-bottom:4px">
+        <div class="inp-row"><span class="inp-lbl">Personnr 1</span><input type="text" id="cfg-pnr1" oninput="saveCfg()" style="font-size:15px"></div>
+        <div class="inp-row">
+          <span class="inp-lbl">Andel P1 %</span>
+          <input type="number" id="cfg-rot1" min="0" max="100" oninput="saveCfg()">
+        </div>
+        <div class="inp-row">
+          <span class="inp-lbl">Max kvar P1<br><span style="font-size:11px;color:var(--t3);font-weight:400">lamt kvar hos Skatteverket</span></span>
+          <input type="number" id="cfg-max1" placeholder="50000" oninput="saveCfg()">
+        </div>
+        <div class="inp-row"><span class="inp-lbl">Personnr 2</span><input type="text" id="cfg-pnr2" oninput="saveCfg()" style="font-size:15px"></div>
+        <div class="inp-row"><span class="inp-lbl">Andel P2 %</span><input type="number" id="cfg-rot2" min="0" max="100" oninput="saveCfg()"></div>
+        <div class="inp-row">
+          <span class="inp-lbl">Max kvar P2<br><span style="font-size:11px;color:var(--t3);font-weight:400">lamt kvar hos Skatteverket</span></span>
+          <input type="number" id="cfg-max2" placeholder="50000" oninput="saveCfg()">
+        </div>
+      </div>
+      <div style="height:20px"></div>
+      <button class="btn btn-red" onclick="deleteProject()">Ta bort projekt</button>
+    </div>
+  </div>
+</div>
+
+<!-- RAPPORT -->
+<div id="page-report" class="page">
+  <div class="header">
+    <button class="back-btn" onclick="goBack()">&#8592; Tillbaka</button>
+    <h1 id="rep-title">Rapport</h1>
+  </div>
+  <div class="content">
+    <div class="info-box">Tryck <b style="color:var(--t1)">Maila kund</b> for att skicka direkt, eller <b style="color:var(--t1)">Skriv ut</b> for att spara som PDF.</div>
+    <div id="rep-body"></div>
+    <div class="btn-2col">
+      <button class="btn btn-blue" onclick="mailReport()">Maila kund</button>
+      <button class="btn btn-orange" onclick="printReport()">Skriv ut/PDF</button>
+    </div>
+  </div>
+</div>
+
+<!-- PDF -->
+<div id="page-pdf" class="page">
+  <div class="header">
+    <button class="back-btn" onclick="goBack()">&#8592; Tillbaka</button>
+    <h1>Faktura</h1>
+  </div>
+  <div class="content">
+    <div class="info-box">Dela → Skriv ut → Spara som PDF</div>
+    <div id="pdf-content"></div>
+  </div>
+</div>
+
+<!-- SHEETS -->
+<div class="sheet-bg" id="sheet-bg" onclick="closeSheet()"></div>
+
+<!-- PICKER -->
+<div class="sheet" id="sh-picker">
+  <div class="sh-handle"></div>
+  <div class="sh-hdr"><div class="sh-title">Valj projekt</div><button class="sh-close" onclick="closeSheet()">X</button></div>
+  <div class="sh-body">
+    <div class="card" id="picker-list"></div>
+    <div style="height:10px"></div>
+    <button class="btn btn-gray" onclick="closeSheet();openSheet('sh-newproj')">+ Skapa nytt projekt</button>
+  </div>
+</div>
+
+<!-- NYTT PROJEKT -->
+<div class="sheet" id="sh-newproj">
+  <div class="sh-handle"></div>
+  <div class="sh-hdr"><div class="sh-title">Nytt projekt</div><button class="sh-close" onclick="closeSheet()">X</button></div>
+  <div class="sh-body">
+    <div class="sh-card">
+      <div class="sh-row"><span class="sh-lbl">Namn *</span><input type="text" id="np-name" placeholder="Villa Svensson"></div>
+      <div class="sh-row"><span class="sh-lbl">Adress</span><input type="text" id="np-addr" placeholder="Gatuadress"></div>
+      <div class="sh-row"><span class="sh-lbl">Kund</span><input type="text" id="np-client" placeholder="Kundens namn"></div>
+      <div class="sh-row"><span class="sh-lbl">E-post</span><input type="email" id="np-email" placeholder="kund@mail.se"></div>
+      <div class="sh-row"><span class="sh-lbl">Personnr 1</span><input type="text" id="np-pnr1" placeholder="AAMMDD-XXXX" style="font-size:15px"></div>
+      <div class="sh-row"><span class="sh-lbl">Personnr 2</span><input type="text" id="np-pnr2" placeholder="AAMMDD-XXXX" style="font-size:15px"></div>
+    </div>
+    <div class="err-msg" id="np-err"></div>
+    <button class="btn btn-green" onclick="createProject()">Skapa projekt</button>
+  </div>
+</div>
+
+<!-- TIMMAR SHEET (redigera) -->
+<div class="sheet" id="sh-h">
+  <div class="sh-handle"></div>
+  <div class="sh-hdr"><div class="sh-title" id="sh-h-title">Timmar</div><button class="sh-close" onclick="closeSheet()">X</button></div>
+  <div class="sh-body">
+    <input type="hidden" id="h-edit-id">
+    <div class="sh-card">
+      <div class="sh-row"><span class="sh-lbl">Datum</span><input type="date" id="h-date"></div>
+      <div class="sh-row"><span class="sh-lbl">Timmar</span><input type="number" id="h-hrs" step="0.5" min="0.5" placeholder="8"></div>
+      <div class="sh-row"><span class="sh-lbl">Vem</span><input type="text" id="h-who" placeholder="Namn"></div>
+      <div class="sh-row"><span class="sh-lbl">Vad</span><input type="text" id="h-what" placeholder="Arbete"></div>
+      <div class="sh-row"><span class="sh-lbl">Typ</span>
+        <select id="h-type" style="flex:1;background:none;border:none;color:var(--t1);font-size:16px;font-family:inherit;text-align:right;outline:none;padding:14px 0;-webkit-appearance:none">
+          <option value="arbete">ROT-berattigat</option>
+          <option value="ovrigt">Ovrigt</option>
+        </select>
+      </div>
+    </div>
+    <div style="font-size:12px;font-weight:700;color:var(--t3);text-transform:uppercase;letter-spacing:.5px;margin:14px 0 8px">Korning samma dag (ex moms)</div>
+    <div class="sh-card">
+      <div class="sh-row"><span class="sh-lbl">Mil</span><input type="number" id="h-bil-mil" step="0.1" min="0" placeholder="0" oninput="updateHBilPrev()"></div>
+      <div class="sh-row"><span class="sh-lbl">Belopp kr</span><input type="number" id="h-bil-amt" min="0" placeholder="0" oninput="updateHBilPrev()"></div>
+    </div>
+    <div id="h-bil-prev" style="font-size:13px;color:var(--orange);text-align:right;margin-bottom:12px"></div>
+    <div class="err-msg" id="h-err"></div>
+    <button class="btn btn-green" id="h-save-btn" onclick="saveH()">Lagg till</button>
+  </div>
+</div>
+
+<!-- UE SHEET -->
+<div class="sheet" id="sh-u">
+  <div class="sh-handle"></div>
+  <div class="sh-hdr"><div class="sh-title" id="sh-u-title">UE-faktura</div><button class="sh-close" onclick="closeSheet()">X</button></div>
+  <div class="sh-body">
+    <input type="hidden" id="u-edit-id">
+    <div class="sh-card">
+      <div class="sh-row"><span class="sh-lbl">Datum</span><input type="date" id="u-date"></div>
+      <div class="sh-row"><span class="sh-lbl">Foretag</span><input type="text" id="u-name" placeholder="Firma AB"></div>
+      <div class="sh-row"><span class="sh-lbl">Beskriv.</span><input type="text" id="u-desc" placeholder="Vad avser fakturan"></div>
+      <div class="sh-row"><span class="sh-lbl">Status</span>
+        <select id="u-paid" style="flex:1;background:none;border:none;color:var(--t1);font-size:16px;font-family:inherit;text-align:right;outline:none;padding:14px 0;-webkit-appearance:none">
+          <option value="0">Obetald till UE</option><option value="1">Betald till UE</option>
+        </select>
+      </div>
+    </div>
+    <div class="split-card">
+      <div class="split-hdr">Dela upp fakturan (alla belopp exklusive moms)</div>
+      <div class="split-row"><span class="split-icon" style="color:var(--blue)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 12l-8.5 8.5a2.121 2.121 0 0 1-3-3L12 9"/><path d="M17.64 15L22 10.64"/><path d="M20.91 11.7l-1.25-1.25c-.6-.6-.93-1.4-.93-2.25v-.86L16.01 4.6a5.008 5.008 0 0 0-6.06.8l-1.27 1.27a5.009 5.009 0 0 0-.8 6.05l1.73 2.81 3.86-3.86 1.68 1.68-3.86 3.86 2.81 1.73a5.01 5.01 0 0 0 6.05-.8l.29-.29c.14-.14.27-.29.38-.45"/></svg></span><div style="flex:1"><div class="split-name" style="color:var(--blue)">Arbete</div><div class="split-note">ROT-berattigat, ex moms</div></div><input type="number" class="split-in" id="u-arb" placeholder="0" min="0" oninput="updateUPrev()"></div>
+      <div class="split-row"><span class="split-icon" style="color:var(--orange)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></span><div style="flex:1"><div class="split-name" style="color:var(--orange)">Material</div><div class="split-note">Ej ROT, ex moms</div></div><input type="number" class="split-in" id="u-mat" placeholder="0" min="0" oninput="updateUPrev()"></div>
+      <div class="split-row"><span class="split-icon" style="color:var(--teal)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17H3a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v9a2 2 0 0 1-2 2h-2"/><circle cx="7.5" cy="17.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg></span><div style="flex:1"><div class="split-name" style="color:var(--teal)">Bilersattning</div><div class="split-note">Ej ROT, ex moms</div></div><input type="number" class="split-in" id="u-bil" placeholder="0" min="0" oninput="updateUPrev()"></div>
+      <div class="split-total"><span style="font-size:13px;color:var(--t2)">Totalt ex moms</span><span id="u-prev" style="font-size:17px;font-weight:700">0 kr</span></div>
+    </div>
+    <div class="err-msg" id="u-err"></div>
+    <button class="btn btn-green" id="u-save-btn" onclick="saveU()">Lagg till</button>
+  </div>
+</div>
+
+<!-- MATERIAL SHEET -->
+<div class="sheet" id="sh-m">
+  <div class="sh-handle"></div>
+  <div class="sh-hdr"><div class="sh-title" id="sh-m-title">Material</div><button class="sh-close" onclick="closeSheet()">X</button></div>
+  <div class="sh-body">
+    <input type="hidden" id="m-edit-id">
+    <div class="info-box">Ange beloppet ink moms - det som star pa fakturan. Paslag laggs pa enligt projektets installningar.</div>
+    <div class="sh-card">
+      <div class="sh-row"><span class="sh-lbl">Datum</span><input type="date" id="m-date"></div>
+      <div class="sh-row"><span class="sh-lbl">Leverantor</span><input type="text" id="m-supplier" placeholder="Bauhaus"></div>
+      <div class="sh-row"><span class="sh-lbl">Vad</span><input type="text" id="m-desc" placeholder="Beskrivning"></div>
+      <div class="sh-row"><span class="sh-lbl">Kostnad ink moms</span><input type="number" id="m-cost" placeholder="0" min="0"></div>
+    </div>
+    <div class="err-msg" id="m-err"></div>
+    <button class="btn btn-green" id="m-save-btn" onclick="saveM()">Lagg till</button>
+  </div>
+</div>
+
+<!-- BIL SHEET -->
+<div class="sheet" id="sh-b">
+  <div class="sh-handle"></div>
+  <div class="sh-hdr"><div class="sh-title" id="sh-b-title">Bilersattning</div><button class="sh-close" onclick="closeSheet()">X</button></div>
+  <div class="sh-body">
+    <input type="hidden" id="b-edit-id">
+    <div class="info-box">Ange bilersattning exklusive moms. Anvand antingen mil (beraknas med kr/mil fran installningar) eller fast belopp.</div>
+    <div class="sh-card">
+      <div class="sh-row"><span class="sh-lbl">Datum</span><input type="date" id="b-date"></div>
+      <div class="sh-row"><span class="sh-lbl">Antal mil</span><input type="number" id="b-mil" placeholder="0" min="0" step="0.1" oninput="updateBilPrev()"></div>
+      <div class="sh-row"><span class="sh-lbl">Fast belopp kr</span><input type="number" id="b-amount" placeholder="0" min="0" oninput="updateBilPrev()"></div>
+      <div class="sh-row"><span class="sh-lbl">Beskriv.</span><input type="text" id="b-desc" placeholder="t.ex. Inkopsresa"></div>
+    </div>
+    <div id="bil-prev-box" style="font-size:13px;color:var(--teal);text-align:right;padding:0 2px;margin-bottom:12px"></div>
+    <div class="err-msg" id="b-err"></div>
+    <button class="btn btn-green" id="b-save-btn" onclick="saveB()">Lagg till</button>
+  </div>
+</div>
+
+<script>
+var STORE = 'bk9';
+var PW = 'osge87OG';
+var SESS = 'bk9s';
+var db = { projects: [] };
+var st = { cid: null, scid: null, vat: 'ink', prev: null, rep: null, sh: null, pfor: null, bilCheck: false, sbilCheck: false };
+
+function checkPW() {
+  var inp = document.getElementById('pw-input');
+  var err = document.getElementById('pw-err');
+  var val = inp ? inp.value : '';
+  if (val === PW) {
+    localStorage.setItem(SESS, 'ok');
+    if (inp) { inp.value = ''; }
+    startApp();
+  } else {
+    if (err) { err.textContent = 'Fel losenord - forsok igen'; }
+    if (inp) { inp.value = ''; inp.focus(); }
+  }
+}
+
+function isLoggedIn() { return localStorage.getItem(SESS) === 'ok'; }
+
+function loadDB() {
+  try {
+    var s = localStorage.getItem(STORE);
+    if (s) { db = JSON.parse(s); }
+    if (!db.projects) { db.projects = []; }
+  } catch(e) {}
+}
+
+function saveDB() {
+  try {
+    localStorage.setItem(STORE, JSON.stringify(db));
+    ['dot1','dot3'].forEach(function(id) {
+      var el = document.getElementById(id);
+      if (!el) { return; }
+      el.classList.add('show');
+      setTimeout(function() { el.classList.remove('show'); }, 1500);
+    });
+  } catch(e) {}
+}
+
+function fmt(n) {
+  return new Intl.NumberFormat('sv-SE', { style: 'currency', currency: 'SEK', maximumFractionDigits: 0 }).format(n);
+}
+function fmtD(s) { if (!s) { return ''; } return new Date(s + 'T12:00:00').toLocaleDateString('sv-SE', { day: 'numeric', month: 'short' }); }
+function fmtDL(s) { if (!s) { return ''; } return new Date(s + 'T12:00:00').toLocaleDateString('sv-SE', { day: 'numeric', month: 'short', year: 'numeric' }); }
+function vat(a, v) { return v > 0 ? a * (1 + v / 100) : a; }
+function mkp(a, p) { return a * (1 + (p || 0) / 100); }
+function today() { return new Date().toISOString().split('T')[0]; }
+function getP() { return db.projects.find(function(p) { return p.id === st.cid; }); }
+function getPS() { return db.projects.find(function(p) { return p.id === st.scid; }); }
+
+function calc(p) {
+  var rate = p.cfg.rate || 650;
+  var mU = p.cfg.mue || 0;
+  var mM = p.cfg.mmat || 0;
+  var vp = p.cfg.vat || 0;
+  var milRate = p.cfg.milrate || 25;
+
+  var th = p.hours.reduce(function(a, r) { return a + r.hrs; }, 0);
+  var hEx = th * rate;
+
+  var uAEx = mkp(p.ue.reduce(function(a, x) { return a + (x.arbete || 0); }, 0), mU);
+  var uMEx = mkp(p.ue.reduce(function(a, x) { return a + (x.material || 0); }, 0), mU);
+  var uBEx = p.ue.reduce(function(a, x) { return a + (x.bil || 0); }, 0);
+  var uEx = uAEx + uMEx + uBEx;
+
+  var mEx = mkp(p.material.reduce(function(a, r) { return a + r.cost; }, 0), mM);
+
+  // Bil from separate bil entries
+  var bEx = (p.bil || []).reduce(function(a, r) {
+    return a + (r.mil || 0) * milRate + (r.amount || 0);
+  }, 0);
+  // Bil from hour rows (logged together with time)
+  bEx += p.hours.reduce(function(a, r) {
+    return a + (r.bil_mil || 0) * milRate + (r.bil_amount || 0);
+  }, 0);
+
+  // Servicebil: fixed cost per project day
+  var sbilRate = p.cfg.sbil || 0;
+  var allDates = [];
+  p.hours.forEach(function(r) { if (r.date && allDates.indexOf(r.date) === -1) { allDates.push(r.date); } });
+  (p.bil || []).forEach(function(r) { if (r.date && allDates.indexOf(r.date) === -1) { allDates.push(r.date); } });
+  p.material.forEach(function(r) { if (r.date && allDates.indexOf(r.date) === -1) { allDates.push(r.date); } });
+  var sbilEx = sbilRate * allDates.length;
+  bEx = bEx + sbilEx;
+
+  var gEx = hEx + uEx + mEx + bEx;
+  var gInk = vat(gEx, vp);
+
+  // ROT on ink moms prices
+  var rotWH = vat(p.hours.filter(function(r) { return r.type === 'arbete'; }).reduce(function(a, r) { return a + r.hrs * rate; }, 0), vp);
+  var rotWU = vat(uAEx, vp);
+  var rw = rotWH + rotWU;
+  var rc = rw * 0.3;
+  var r1r = rc * (p.cfg.rot1 || 0) / 100;
+  var r2r = rc * (p.cfg.rot2 || 0) / 100;
+  var m1 = p.cfg.rotMax1 != null ? p.cfg.rotMax1 : Infinity;
+  var m2 = p.cfg.rotMax2 != null ? p.cfg.rotMax2 : Infinity;
+  var r1 = Math.min(r1r, m1);
+  var r2 = Math.min(r2r, m2);
+  var rA = r1 + r2;
+
+  var iH = p.hours.filter(function(r) { return r.invoiced; }).reduce(function(a, r) { return a + r.hrs * rate; }, 0);
+  var iU = mkp(p.ue.filter(function(r) { return r.invoiced; }).reduce(function(a, r) { return a + (r.arbete || 0); }, 0), mU)
+    + mkp(p.ue.filter(function(r) { return r.invoiced; }).reduce(function(a, r) { return a + (r.material || 0); }, 0), mU)
+    + p.ue.filter(function(r) { return r.invoiced; }).reduce(function(a, r) { return a + (r.bil || 0); }, 0);
+  var iM = mkp(p.material.filter(function(r) { return r.invoiced; }).reduce(function(a, r) { return a + r.cost; }, 0), mM);
+  var iB = (p.bil || []).filter(function(r) { return r.invoiced; }).reduce(function(a, r) {
+    return a + (r.mil || 0) * milRate + (r.amount || 0);
+  }, 0);
+  // Also count invoiced bil from hour rows
+  iB += p.hours.filter(function(r) { return r.invoiced && (r.bil_mil || r.bil_amount); }).reduce(function(a, r) {
+    return a + (r.bil_mil || 0) * milRate + (r.bil_amount || 0);
+  }, 0);
+  var iEx = iH + iU + iM + iB;
+
+  return { rate: rate, mU: mU, mM: mM, vp: vp, milRate: milRate, sbilRate: sbilRate, sbilEx: sbilEx, th: th, hEx: hEx, uAEx: uAEx, uEx: uEx, mEx: mEx, bEx: bEx, gEx: gEx, gInk: gInk, rw: rw, rc: rc, r1: r1, r2: r2, rA: rA, iEx: iEx };
+}
+
+function sv(ex, vp) { return st.vat === 'ink' && vp > 0 ? fmt(vat(ex, vp)) : fmt(ex); }
+
+function showPage(id) {
+  st.prev = document.querySelector('.page.active') ? document.querySelector('.page.active').id : null;
+  document.querySelectorAll('.page').forEach(function(p) { p.classList.remove('active'); });
+  document.getElementById(id).classList.add('active');
+  window.scrollTo(0, 0);
+}
+function goBack() { showPage(st.prev || 'page-proj'); }
+
+function buildNavs() {
+  var items = [
+    { id: 'page-log', icon: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>', lbl: 'Logga' },
+    { id: 'page-proj', icon: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/></svg>', lbl: 'Projekt' },
+    { id: 'page-send', icon: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>', lbl: 'Skicka' }
+  ];
+  ['nav1-inner','nav2-inner','nav3-inner'].forEach(function(nid) {
+    var nav = document.getElementById(nid);
+    if (!nav || nav.children.length > 0) { return; }
+    items.forEach(function(item) {
+      var btn = document.createElement('button');
+      btn.className = 'nav-btn';
+      btn.innerHTML = '<span class="nav-icon">' + item.icon + '</span><span>' + item.lbl + '</span>';
+      btn.onclick = function() {
+        document.querySelectorAll('.nav-btn').forEach(function(b) { b.classList.remove('active'); });
+        btn.classList.add('active');
+        if (item.id === 'page-log') { updateLogDate(); renderRecent(); showPage('page-log'); }
+        else if (item.id === 'page-proj') { renderProjList(); showPage('page-proj'); }
+        else { renderSend(); showPage('page-send'); }
+      };
+      nav.appendChild(btn);
+    });
+  });
+}
+
+function openSheet(id) {
+  closeSheet();
+  st.sh = id;
+  document.getElementById('sheet-bg').classList.add('open');
+  document.getElementById(id).classList.add('open');
+}
+function closeSheet() {
+  if (st.sh) { document.getElementById(st.sh).classList.remove('open'); st.sh = null; }
+  document.getElementById('sheet-bg').classList.remove('open');
+}
+
+function openPicker(forWhat) {
+  st.pfor = forWhat;
+  var list = document.getElementById('picker-list');
+  if (!db.projects.length) {
+    list.innerHTML = '<div class="picker-item" style="cursor:default"><div style="font-size:15px;color:var(--t3)">Inga projekt annu</div><button onclick="closeSheet();openSheet(\"sh-newproj\")" style="background:var(--green);color:#000;border:none;border-radius:8px;padding:7px 14px;font-size:13px;font-weight:700;font-family:inherit;cursor:pointer">+ Skapa</button></div>';
+  } else {
+    var html = '';
+    db.projects.forEach(function(p) {
+      var sel = forWhat === 'send' ? (p.id === st.scid) : (p.id === st.cid);
+      var cp = calc(p);
+      var typ = p.cfg.typ === 'fastpris' ? 'Fastpris' : (p.cfg.rate || 650) + ' kr/h';
+      var moms = p.cfg.vat > 0 ? ' / ' + p.cfg.vat + '% moms' : '';
+      html += '<div class="picker-item" onclick="selectProj(' + p.id + ')">'
+        + '<div class="picker-dot ' + (sel ? 'sel' : '') + '"></div>'
+        + '<div style="flex:1"><div style="font-size:17px;font-weight:600">' + p.name + '</div>'
+        + '<div style="font-size:12px;color:var(--t3);margin-top:2px">' + typ + moms + (p.address ? ' / ' + p.address : '') + '</div></div>'
+        + '<div style="text-align:right;flex-shrink:0"><div style="font-size:15px;font-weight:700;color:var(--blue)">' + fmt(cp.gInk - cp.rA) + '</div>'
+        + '<div style="font-size:10px;color:var(--t3)">ink moms</div></div>'
+        + '</div>';
+    });
+    list.innerHTML = html;
+  }
+  openSheet('sh-picker');
+}
+
+function goToCurrentProject() {
+  if (!st.cid) { return; }
+  openDetail(st.cid);
+}
+
+function selectProj(pid) {
+  if (st.pfor === 'send') {
+    st.scid = pid;
+    var p = db.projects.find(function(x) { return x.id === pid; });
+    document.getElementById('send-pill-name').textContent = p ? p.name : 'Valj projekt';
+    renderSend();
+  } else {
+    st.cid = pid;
+    var p2 = db.projects.find(function(x) { return x.id === pid; });
+    document.getElementById('log-pill-name').textContent = p2 ? p2.name : 'Valj projekt';
+    var gotoBtn = document.getElementById('goto-proj-btn');
+    if (gotoBtn) { gotoBtn.style.display = 'block'; }
+    renderRecent();
+    updateSbilHint();
+    updateMilPrev();
+    renderTodaySummary();
+    // Pre-fill who from last entry
+    var pp = db.projects.find(function(x) { return x.id === pid; });
+    if (pp && pp.hours.length) {
+      var whoEl = document.getElementById('ql-who');
+      if (whoEl && !whoEl.value) { whoEl.value = pp.hours[pp.hours.length - 1].who || ''; }
+    }
+  }
+  closeSheet();
+}
+
+function updateLogDate() {
+  var el = document.getElementById('log-date');
+  if (el) { el.textContent = new Date().toLocaleDateString('sv-SE', { weekday: 'long', day: 'numeric', month: 'long' }); }
+  var t = today();
+  ['ql-date','u-date','m-date','b-date'].forEach(function(id) {
+    var el2 = document.getElementById(id); if (el2 && !el2.value) { el2.value = t; }
+  });
+}
+
+function toggleBilCheck() {
+  st.bilCheck = !st.bilCheck;
+  var box = document.getElementById('bil-checkbox');
+  var inline = document.getElementById('bil-inline');
+  if (box) { box.classList.toggle('checked', st.bilCheck); }
+  if (inline) { inline.classList.toggle('hidden', !st.bilCheck); }
+  if (st.bilCheck) { showBilSuggestions(); }
+}
+
+function showBilSuggestions() {
+  var p = getP();
+  if (!p) { return; }
+  var suggestEl = document.getElementById('mil-suggest');
+  if (!suggestEl) { return; }
+  var suggestions = [];
+  var milRate = p.cfg.milrate || 25;
+  if (p.cfg.sbil > 0) {
+    suggestions.push({ label: 'Servicebil ' + fmt(p.cfg.sbil) + ' ex', amount: p.cfg.sbil, mil: 0 });
+  }
+  [5, 10, 15, 20, 30, 50].forEach(function(mil) {
+    suggestions.push({ label: mil + ' mil', amount: 0, mil: mil });
+  });
+  suggestEl.style.display = 'block';
+  var html = '<div style="font-size:11px;color:var(--t3);margin-bottom:8px;font-weight:700;text-transform:uppercase;letter-spacing:.5px">Snabbval</div><div style="display:flex;gap:6px;flex-wrap:wrap">';
+  suggestions.forEach(function(s) {
+    html += '<button onclick="applBilSuggest(' + s.mil + ',' + s.amount + ')" style="background:rgba(255,149,0,.1);border:1px solid rgba(255,149,0,.25);color:var(--orange);border-radius:20px;padding:7px 14px;font-size:13px;font-weight:700;font-family:inherit;cursor:pointer;white-space:nowrap">' + s.label + '</button>';
+  });
+  html += '</div>';
+  suggestEl.innerHTML = html;
+}
+
+function applBilSuggest(mil, amount) {
+  var milEl = document.getElementById('ql-mil');
+  var amtEl = document.getElementById('ql-bilamt');
+  if (milEl) { milEl.value = mil > 0 ? mil : ''; }
+  if (amtEl) { amtEl.value = amount > 0 ? amount : ''; }
+  updateMilPrev();
+}
+
+function toggleSbilCheck() {
+  st.sbilCheck = !st.sbilCheck;
+  var box = document.getElementById('sbil-checkbox');
+  if (box) { box.classList.toggle('checked', st.sbilCheck); }
+}
+
+function updateSbilHint() {
+  var p = getP();
+  var bilSub = document.getElementById('bil-check-sub');
+  if (!p) { return; }
+  var parts = [];
+  if (p.cfg.milrate) { parts.push((p.cfg.milrate || 25) + ' kr/mil'); }
+  if (p.cfg.sbil > 0) { parts.push('Servicebil ' + fmt(p.cfg.sbil) + ' kr/dag'); }
+  if (bilSub) { bilSub.textContent = parts.length ? parts.join(' / ') + ' (ex moms)' : 'Ange belopp ex moms'; }
+}
+
+function updateMilPrev() {
+  var p = getP();
+  var milRate = p ? (p.cfg.milrate || 25) : 25;
+  var vp = p ? (p.cfg.vat || 0) : 0;
+  var mil = parseFloat(document.getElementById('ql-mil').value) || 0;
+  var fix = parseFloat(document.getElementById('ql-bilamt').value) || 0;
+  var totalEx = mil * milRate + fix;
+  var totalInk = vp > 0 ? totalEx * (1 + vp / 100) : totalEx;
+  var el = document.getElementById('mil-prev');
+  var amtEl = document.getElementById('bil-check-amount');
+  if (totalEx > 0) {
+    var txt = '';
+    if (mil > 0) { txt += mil + ' mil x ' + milRate + ' = ' + fmt(mil * milRate) + ' ex'; }
+    if (fix > 0) { txt += (txt ? ' + ' : '') + fmt(fix) + ' ex'; }
+    if (vp > 0) { txt += ' = ' + fmt(totalInk) + ' ink'; }
+    if (el) { el.textContent = txt; }
+    if (amtEl) { amtEl.textContent = fmt(totalEx) + ' ex'; amtEl.style.display = 'block'; }
+  } else {
+    if (el) { el.textContent = ''; }
+    if (amtEl) { amtEl.style.display = 'none'; }
+  }
+}
+
+function updateBilPrev() {
+  var p = getP();
+  var milRate = p ? (p.cfg.milrate || 25) : 25;
+  var mil = parseFloat(document.getElementById('b-mil').value) || 0;
+  var fix = parseFloat(document.getElementById('b-amount').value) || 0;
+  var total = mil * milRate + fix;
+  var el = document.getElementById('bil-prev-box');
+  if (el) {
+    if (mil > 0) { el.textContent = mil + ' mil x ' + milRate + ' kr/mil = ' + fmt(mil * milRate) + (fix > 0 ? ' + ' + fmt(fix) + ' = ' + fmt(total) : ''); }
+    else if (fix > 0) { el.textContent = 'Belopp: ' + fmt(fix); }
+    else { el.textContent = ''; }
+  }
+}
+
+function quickLog() {
+  var err = document.getElementById('ql-err');
+  if (!st.cid) { err.textContent = 'Valj ett projekt'; return; }
+  var date = document.getElementById('ql-date').value;
+  var hrsV = document.getElementById('ql-hrs').value;
+  if (!date) { err.textContent = 'Ange datum'; return; }
+  var h = parseFloat(hrsV);
+  if (!hrsV || isNaN(h) || h <= 0) { err.textContent = 'Ange timmar'; return; }
+  err.textContent = '';
+  var p = getP();
+  // Get bil values BEFORE pushing
+  var bilMilQ = st.bilCheck ? (parseFloat(document.getElementById('ql-mil').value) || 0) : 0;
+  var bilAmtQ = st.bilCheck ? (parseFloat(document.getElementById('ql-bilamt').value) || 0) : 0;
+  p.hours.push({ id: Date.now(), date: date, hrs: h, who: document.getElementById('ql-who').value.trim(), what: document.getElementById('ql-what').value.trim(), type: document.getElementById('ql-type').value, invoiced: false, bil_mil: bilMilQ, bil_amount: bilAmtQ });
+
+  if (st.bilCheck) {
+    document.getElementById('ql-mil').value = '';
+    document.getElementById('ql-bilamt').value = '';
+    document.getElementById('mil-prev').textContent = '';
+    st.bilCheck = false;
+    var box = document.getElementById('bil-checkbox');
+    var inline = document.getElementById('bil-inline');
+    if (box) { box.classList.remove('checked'); }
+    if (inline) { inline.classList.add('hidden'); }
+  }
+
+  saveDB();
+  document.getElementById('ql-hrs').value = '';
+  document.getElementById('ql-who').value = '';
+  document.getElementById('ql-what').value = '';
+  renderRecent();
+  var btn = document.getElementById('ql-btn');
+  btn.textContent = 'Loggat!';
+  btn.style.background = '#20a040';
+  setTimeout(function() { btn.textContent = '+ Logga timmar'; btn.style.background = ''; }, 1400);
+}
+
+function updateQBPrev() {
+  var p = getP();
+  var milRate = p ? (p.cfg.milrate || 25) : 25;
+  var vp = p ? (p.cfg.vat || 0) : 0;
+  var mil = parseFloat(document.getElementById('qb-mil').value) || 0;
+  var amt = parseFloat(document.getElementById('qb-amt').value) || 0;
+  var totalEx = mil * milRate + amt;
+  var totalInk = vp > 0 ? totalEx * (1 + vp / 100) : totalEx;
+  var el = document.getElementById('qb-prev');
+  if (el) {
+    if (totalEx > 0) {
+      var txt = '';
+      if (mil > 0) { txt += mil + ' mil x ' + milRate + ' kr/mil = ' + fmt(mil * milRate) + ' ex'; }
+      if (amt > 0) { txt += (txt ? ' + ' : '') + 'fast ' + fmt(amt) + ' ex'; }
+      if (vp > 0) { txt += ' = ' + fmt(totalInk) + ' ink moms'; }
+      el.textContent = txt;
+    } else { el.textContent = ''; }
+  }
+}
+
+function quickBil() {
+  var err = document.getElementById('qb-err');
+  if (!st.cid) { err.textContent = 'Valj ett projekt'; return; }
+  var date = document.getElementById('qb-date').value;
+  if (!date) { err.textContent = 'Ange datum'; return; }
+  var mil = parseFloat(document.getElementById('qb-mil').value) || 0;
+  var amt = parseFloat(document.getElementById('qb-amt').value) || 0;
+  if (!mil && !amt) { err.textContent = 'Ange mil eller belopp'; return; }
+  err.textContent = '';
+  var p = getP();
+  if (!p.bil) { p.bil = []; }
+  p.bil.push({ id: Date.now(), date: date, mil: mil, amount: amt, desc: document.getElementById('qb-desc').value.trim(), invoiced: false });
+  saveDB();
+  document.getElementById('qb-mil').value = '';
+  document.getElementById('qb-amt').value = '';
+  document.getElementById('qb-desc').value = '';
+  document.getElementById('qb-prev').textContent = '';
+  renderBilRecent();
+  var btn = document.getElementById('qb-btn');
+  if (btn) { btn.textContent = 'Loggat!'; btn.style.background = '#20a040'; setTimeout(function() { btn.textContent = '+ Logga korning'; btn.style.background = ''; }, 1400); }
+}
+
+function renderTodaySummary() {
+  var box = document.getElementById('today-summary');
+  var content = document.getElementById('today-content');
+  if (!box || !content || !st.cid || !getP()) { if (box) { box.classList.add('hidden'); } return; }
+  var p = getP();
+  var c = calc(p);
+  var t = today();
+  var todayHours = p.hours.filter(function(r) { return r.date === t; });
+  var todayBil = (p.bil || []).filter(function(r) { return r.date === t; });
+  if (!todayHours.length && !todayBil.length) { box.classList.add('hidden'); return; }
+  box.classList.remove('hidden');
+  var parts = [];
+  if (todayHours.length) {
+    var hrs = todayHours.reduce(function(a, r) { return a + r.hrs; }, 0);
+    var bilOnH = todayHours.reduce(function(a, r) { return a + (r.bil_mil || 0) * c.milRate + (r.bil_amount || 0); }, 0);
+    parts.push('<div><div style="font-size:22px;font-weight:800;color:var(--blue)">' + hrs + 'h</div><div style="font-size:11px;color:var(--t3)">timmar</div></div>');
+    if (bilOnH > 0) { parts.push('<div><div style="font-size:22px;font-weight:800;color:var(--orange)">' + fmt(bilOnH) + '</div><div style="font-size:11px;color:var(--t3)">korning ex</div></div>'); }
+  }
+  var hEx = todayHours.reduce(function(a, r) { return a + r.hrs * c.rate; }, 0);
+  var bEx = todayHours.reduce(function(a, r) { return a + (r.bil_mil || 0) * c.milRate + (r.bil_amount || 0); }, 0);
+  var tot = hEx + bEx;
+  parts.push('<div><div style="font-size:22px;font-weight:800;color:var(--green)">' + fmt(tot) + '</div><div style="font-size:11px;color:var(--t3)">ex moms</div></div>');
+  content.innerHTML = parts.join('<div style="width:1px;background:var(--sep);align-self:stretch"></div>');
+}
+
+function renderRecent() {
+  var sec = document.getElementById('recent-sec');
+  var list = document.getElementById('recent-list');
+  if (!st.cid || !getP()) { sec.classList.add('hidden'); return; }
+  var p = getP();
+  var c = calc(p);
+  var recent = p.hours.slice().sort(function(a, b) { return b.date.localeCompare(a.date); }).slice(0, 5);
+  if (!recent.length) { sec.classList.add('hidden'); return; }
+  sec.classList.remove('hidden');
+  var html = '';
+  recent.forEach(function(r) {
+    var hEx = r.hrs * c.rate;
+    var bilEx = (r.bil_mil || 0) * c.milRate + (r.bil_amount || 0);
+    var totalEx = hEx + bilEx;
+    var meta = [r.who, r.what].filter(Boolean).join(' / ');
+    var bilTxt = '';
+    if (r.bil_mil > 0) { bilTxt += r.bil_mil + ' mil'; }
+    if (r.bil_amount > 0) { bilTxt += (bilTxt ? ' + ' : '') + fmt(r.bil_amount) + ' kr'; }
+    html += '<div class="entry ' + (r.invoiced ? 'faded' : '') + '">'
+      + '<div class="entry-body"><div class="entry-title">' + fmtD(r.date) + '</div>'
+      + (meta ? '<div class="entry-sub">' + meta + '</div>' : '')
+      + '<div class="entry-tags">'
+      + '<span class="tag ' + (r.type === 'arbete' ? 'tag-blue' : 'tag-orange') + '">' + (r.type === 'arbete' ? 'ROT' : 'Ovrigt') + '</span>'
+      + (bilTxt ? '<span class="tag tag-orange">Bil: ' + bilTxt + '</span>' : '')
+      + '<span class="tag ' + (r.invoiced ? 'tag-green' : 'tag-gold') + '">' + (r.invoiced ? 'Fakturerat' : 'Ej fakturerat') + '</span>'
+      + '</div></div>'
+      + '<div class="entry-right"><div class="entry-amt">' + r.hrs + ' h' + (bilEx > 0 ? ' + bil' : '') + '</div>'
+      + '<div class="entry-sub2">' + fmt(hEx) + ' ex' + (bilEx > 0 ? ' + ' + fmt(bilEx) : '') + '</div>'
+      + '</div>'
+      + '<div class="entry-btns">'
+      + '<button class="ebtn edit" onclick="editH(' + r.id + ')">Andra</button>'
+      + '<button class="ebtn ' + (r.invoiced ? 'ok' : '') + '" onclick="togH(' + r.id + ')">' + (r.invoiced ? 'Ej' : 'Fakt.') + '</button>'
+      + '<button class="ebtn del" onclick="delH(' + r.id + ')">X</button>'
+      + '</div></div>';
+  });
+  list.innerHTML = html;
+  renderBilRecent();
+  renderTodaySummary();
+}
+
+
+function renderProjList() {
+  var el = document.getElementById('proj-list');
+  if (!db.projects.length) {
+    el.innerHTML = '<div style="text-align:center;padding:60px 20px">'
+      + '<div style="font-size:48px;margin-bottom:16px">&#127959;</div>'
+      + '<div style="font-size:19px;font-weight:700;margin-bottom:8px">Inga projekt annu</div>'
+      + '<div style="font-size:14px;color:var(--t2);margin-bottom:24px">Skapa ditt forsta projekt</div>'
+      + '</div>';
+    return;
+  }
+  var html = '';
+  db.projects.slice().reverse().forEach(function(p) {
+    var c = calc(p);
+    var pct = c.gEx > 0 ? Math.round(c.iEx / c.gEx * 100) : 0;
+    var after = fmt(c.gInk - c.rA);
+    html += '<div class="proj-card" onclick="openDetail(' + p.id + ')">'
+      + '<div class="proj-name">' + p.name + '</div>'
+      + '<div class="proj-addr">' + (p.address || p.client || '') + '</div>'
+      + '<div class="proj-big">' + after + '</div>'
+      + '<div class="proj-bigsub">kunden betalar efter ROT (ink moms)</div>'
+      + '<div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px">'
+      + '<span class="chip" style="background:rgba(0,122,255,.12);color:var(--blue)">' + fmt(c.gEx) + ' ex</span>'
+      + '<span class="chip" style="background:rgba(90,200,250,.1);color:var(--teal)">ROT -' + fmt(c.rA) + '</span>'
+      + '<span class="chip" style="background:rgba(52,199,89,.1);color:var(--green)">Fakt. ' + pct + '%</span>'
+      + '</div>'
+      + '<div class="prog-mini"><div class="prog-mini-fill" style="width:' + pct + '%"></div></div>'
+      + '</div>';
+  });
+  el.innerHTML = html;
+}
+
+function createProject() {
+  var name = document.getElementById('np-name').value.trim();
+  if (!name) { document.getElementById('np-err').textContent = 'Ange projektnamn'; return; }
+  var p = {
+    id: Date.now(), name: name,
+    address: document.getElementById('np-addr').value.trim(),
+    client: document.getElementById('np-client').value.trim(),
+    cfg: { rate: 650, mue: 0, mmat: 0, vat: 25, email: document.getElementById('np-email').value.trim(), orgnr: '', milrate: 25, sbil: 0, pnr1: document.getElementById('np-pnr1').value.trim(), pnr2: document.getElementById('np-pnr2').value.trim(), rot1: 50, rot2: 50, rotMax1: null, rotMax2: null, typ: 'lopande', fastpris: null, offert: null },
+    hours: [], ue: [], material: [], bil: []
+  };
+  db.projects.push(p);
+  saveDB();
+  st.cid = p.id; st.scid = p.id;
+  ['np-name','np-addr','np-client','np-email','np-pnr1','np-pnr2'].forEach(function(id) { document.getElementById(id).value = ''; });
+  document.getElementById('np-err').textContent = '';
+  document.getElementById('log-pill-name').textContent = p.name;
+  document.getElementById('send-pill-name').textContent = p.name;
+  closeSheet();
+  renderProjList();
+  openDetail(p.id);
+}
+
+function openDetail(id) {
+  st.cid = id; st.vat = 'ink';
+  var p = getP();
+  document.getElementById('det-name').textContent = p.name;
+  document.getElementById('det-sub').textContent = p.address || p.client || '';
+  document.getElementById('cfg-rate').value = p.cfg.rate || 650;
+  document.getElementById('cfg-vat').value = p.cfg.vat != null ? p.cfg.vat : 25;
+  document.getElementById('cfg-mue').value = p.cfg.mue || 0;
+  document.getElementById('cfg-mmat').value = p.cfg.mmat || 0;
+  document.getElementById('cfg-email').value = p.cfg.email || '';
+  document.getElementById('cfg-orgnr').value = p.cfg.orgnr || '';
+  document.getElementById('cfg-milrate').value = p.cfg.milrate || 25;
+  document.getElementById('cfg-sbil').value = p.cfg.sbil || '';
+  document.getElementById('cfg-pnr1').value = p.cfg.pnr1 || '';
+  document.getElementById('cfg-rot1').value = p.cfg.rot1 != null ? p.cfg.rot1 : 50;
+  document.getElementById('cfg-max1').value = p.cfg.rotMax1 || '';
+  document.getElementById('cfg-pnr2').value = p.cfg.pnr2 || '';
+  document.getElementById('cfg-rot2').value = p.cfg.rot2 != null ? p.cfg.rot2 : 50;
+  document.getElementById('cfg-max2').value = p.cfg.rotMax2 || '';
+  var typEl = document.getElementById('cfg-typ');
+  if (typEl) { typEl.value = p.cfg.typ || 'lopande'; }
+  var fpEl = document.getElementById('cfg-fastpris');
+  if (fpEl) { fpEl.value = p.cfg.fastpris || ''; }
+  var offEl = document.getElementById('cfg-offert');
+  if (offEl) { offEl.value = p.cfg.offert || ''; }
+  var fpRow = document.getElementById('fastpris-row');
+  var offRow = document.getElementById('offert-row');
+  var fpNote = document.getElementById('fastpris-note');
+  if (fpRow) { fpRow.style.display = (p.cfg.typ === 'fastpris') ? 'flex' : 'none'; }
+  if (offRow) { offRow.style.display = (p.cfg.typ === 'fastpris') ? 'flex' : 'none'; }
+  if (fpNote) { fpNote.classList.toggle('hidden', p.cfg.typ !== 'fastpris'); }
+  document.getElementById('vat-ex').classList.remove('active');
+  document.getElementById('vat-ink').classList.add('active');
+  showSeg(0, document.querySelector('.seg-btn'));
+  renderDetail();
+  showPage('page-detail');
+}
+
+function deleteProject() {
+  if (!confirm('Ta bort projektet?')) { return; }
+  db.projects = db.projects.filter(function(x) { return x.id !== st.cid; });
+  saveDB(); renderProjList(); showPage('page-proj');
+}
+
+function saveCfg() {
+  var p = getP(); if (!p) { return; }
+  p.cfg.rate = parseFloat(document.getElementById('cfg-rate').value) || 650;
+  p.cfg.vat = parseInt(document.getElementById('cfg-vat').value) || 0;
+  p.cfg.mue = parseFloat(document.getElementById('cfg-mue').value) || 0;
+  p.cfg.mmat = parseFloat(document.getElementById('cfg-mmat').value) || 0;
+  p.cfg.email = document.getElementById('cfg-email').value.trim();
+  p.cfg.orgnr = document.getElementById('cfg-orgnr').value.trim();
+  p.cfg.milrate = parseFloat(document.getElementById('cfg-milrate').value) || 25;
+  p.cfg.sbil = parseFloat(document.getElementById('cfg-sbil').value) || 0;
+  p.cfg.pnr1 = document.getElementById('cfg-pnr1').value.trim();
+  p.cfg.rot1 = parseFloat(document.getElementById('cfg-rot1').value) || 0;
+  p.cfg.rotMax1 = parseFloat(document.getElementById('cfg-max1').value) || null;
+  p.cfg.pnr2 = document.getElementById('cfg-pnr2').value.trim();
+  p.cfg.rot2 = parseFloat(document.getElementById('cfg-rot2').value) || 0;
+  p.cfg.rotMax2 = parseFloat(document.getElementById('cfg-max2').value) || null;
+  var typEl2 = document.getElementById('cfg-typ');
+  p.cfg.typ = typEl2 ? typEl2.value : 'lopande';
+  p.cfg.fastpris = parseFloat(document.getElementById('cfg-fastpris').value) || null;
+  p.cfg.offert = parseFloat(document.getElementById('cfg-offert').value) || null;
+  var fpRow2 = document.getElementById('fastpris-row');
+  var offRow2 = document.getElementById('offert-row');
+  var fpNote2 = document.getElementById('fastpris-note');
+  if (fpRow2) { fpRow2.style.display = p.cfg.typ === 'fastpris' ? 'flex' : 'none'; }
+  if (offRow2) { offRow2.style.display = p.cfg.typ === 'fastpris' ? 'flex' : 'none'; }
+  if (fpNote2) { fpNote2.classList.toggle('hidden', p.cfg.typ !== 'fastpris'); }
+  saveDB(); renderDetail();
+}
+
+function setVat(mode) {
+  st.vat = mode;
+  document.getElementById('vat-ex').classList.toggle('active', mode === 'ex');
+  document.getElementById('vat-ink').classList.toggle('active', mode === 'ink');
+  renderDetail();
+}
+
+function showSeg(n, el) {
+  document.querySelectorAll('.seg-btn').forEach(function(b) { b.classList.remove('active'); });
+  if (el) { el.classList.add('active'); }
+  [0,1,2,3,4].forEach(function(i) { var s = document.getElementById('seg' + i); if (s) { s.classList.toggle('hidden', i !== n); } });
+}
+
+function renderDetail() {
+  var p = getP(); if (!p) { return; }
+  var c = calc(p);
+  var pct = c.gEx > 0 ? Math.round(c.iEx / c.gEx * 100) : 0;
+
+  // Fastpris logic
+  var isFast = p.cfg.typ === 'fastpris';
+  var fastpris = p.cfg.fastpris || 0;
+  var marginal = isFast ? fastpris - c.gInk : 0;
+  var marginalPct = isFast && fastpris > 0 ? Math.round(marginal / fastpris * 100) : 0;
+
+  if (isFast) {
+    document.getElementById('det-after').textContent = fmt(fastpris);
+    document.getElementById('det-after-sub').textContent = 'fastpris ink moms';
+    document.getElementById('det-chip-tot').textContent = fmt(c.gInk) + ' kostnad';
+    document.getElementById('det-chip-rot').textContent = marginal >= 0 ? 'Marginal +' + fmt(marginal) : 'Over budget ' + fmt(Math.abs(marginal));
+    document.getElementById('det-chip-rot').style.color = marginal >= 0 ? 'var(--green)' : 'var(--red)';
+    document.getElementById('det-chip-pct').textContent = 'Marginal ' + marginalPct + '%';
+  } else {
+    document.getElementById('det-after').textContent = fmt(c.gInk - c.rA);
+    document.getElementById('det-after-sub').textContent = 'kunden betalar efter ROT';
+    document.getElementById('det-chip-tot').textContent = fmt(c.gEx) + ' ex moms';
+    document.getElementById('det-chip-rot').textContent = 'ROT -' + fmt(c.rA);
+    document.getElementById('det-chip-rot').style.color = 'var(--teal)';
+    document.getElementById('det-chip-pct').textContent = 'Fakt. ' + pct + '%';
+  }
+  document.getElementById('det-after-sub').textContent = 'ink moms';
+  document.getElementById('det-chip-tot').textContent = sv(c.gEx, c.vp) + ' totalt';
+  document.getElementById('det-chip-rot').textContent = 'ROT -' + fmt(c.rA);
+  document.getElementById('det-chip-pct').textContent = 'Fakt. ' + pct + '%';
+  document.getElementById('det-pct').textContent = pct + '%';
+  document.getElementById('det-bar').style.width = pct + '%';
+
+  document.getElementById('ov-hrs').textContent = c.th + ' h';
+  document.getElementById('ov-hrs-s').textContent = sv(c.hEx, c.vp);
+  document.getElementById('ov-ue').textContent = sv(c.uEx, c.vp);
+  document.getElementById('ov-mat').textContent = sv(c.mEx, c.vp);
+  document.getElementById('ov-bil').textContent = sv(c.bEx, c.vp) + (c.sbilEx > 0 ? ' (inkl. servicebil ' + fmt(c.sbilEx) + ')' : '');
+  document.getElementById('ov-tot').textContent = sv(c.gEx, c.vp);
+  document.getElementById('ov-tot-s').textContent = st.vat === 'ink' && c.vp > 0 ? 'ink moms' : 'ex moms';
+  // Fastpris marginal box
+  var fpBox = document.getElementById('fastpris-stat-box');
+  if (fpBox) {
+    if (isFast && fastpris > 0) {
+      fpBox.style.display = 'block';
+      fpBox.innerHTML = '<div class="stat-lbl" style="color:' + (marginal >= 0 ? 'var(--green)' : 'var(--red)') + '">Marginal (fastpris)</div>'
+        + '<div class="stat-val" style="font-size:24px;color:' + (marginal >= 0 ? 'var(--green)' : 'var(--red)') + '">' + (marginal >= 0 ? '+' : '') + fmt(marginal) + '</div>'
+        + '<div class="stat-sub">Fastpris ' + fmt(fastpris) + ' / Kostnad ' + fmt(c.gInk) + ' ink moms</div>';
+    } else {
+      fpBox.style.display = 'none';
+    }
+  }
+  document.getElementById('ov-rw').textContent = fmt(c.rw);
+  document.getElementById('ov-rc').textContent = fmt(c.rc);
+  document.getElementById('ov-p1n').textContent = 'P1 (' + (p.cfg.rot1 || 0) + '%) ' + (p.cfg.pnr1 || '-');
+  document.getElementById('ov-p1v').textContent = fmt(c.r1);
+  document.getElementById('ov-p2n').textContent = 'P2 (' + (p.cfg.rot2 || 0) + '%) ' + (p.cfg.pnr2 || '-');
+  document.getElementById('ov-p2v').textContent = fmt(c.r2);
+  document.getElementById('ov-after').textContent = fmt(c.gInk - c.rA);
+
+  var wm = {};
+  p.hours.forEach(function(r) { var k = r.who || 'Okand'; if (!wm[k]) { wm[k] = { hrs: 0, ex: 0 }; } wm[k].hrs += r.hrs; wm[k].ex += r.hrs * c.rate; });
+  var wkeys = Object.keys(wm);
+  var wsec = document.getElementById('workers-sec');
+  if (wkeys.length) {
+    wsec.style.display = 'block';
+    var whtml = '';
+    wkeys.sort().forEach(function(n) {
+      whtml += '<div class="list-row" style="cursor:default"><span class="row-lbl">' + n + '<div class="row-sub">' + wm[n].hrs + ' h</div></span><span class="row-val">' + sv(wm[n].ex, c.vp) + '</span></div>';
+    });
+    document.getElementById('workers-list').innerHTML = whtml;
+  } else { wsec.style.display = 'none'; }
+
+  renderHours(p, c); renderUE(p, c); renderMat(p, c); renderBil(p, c); renderBilRecent();
+}
+
+function entryBtns(editFn, editId, togFn, togId, togDone, delFn, delId, extraBtn) {
+  var tog = togDone ? 'Ej fakt.' : 'Fakt.';
+  return '<div class="entry-btns">'
+    + '<button class="ebtn edit" onclick="' + editFn + '(' + editId + ')">Andra</button>'
+    + (extraBtn || '')
+    + '<button class="ebtn ' + (togDone ? 'ok' : '') + '" onclick="' + togFn + '(' + togId + ')">' + tog + '</button>'
+    + '<button class="ebtn del" onclick="' + delFn + '(' + delId + ')">X</button>'
+    + '</div>';
+}
+
+function renderHours(p, c) {
+  var hs = p.hours.slice().sort(function(a, b) { return a.date.localeCompare(b.date); });
+  if (!hs.length) { document.getElementById('hours-list').innerHTML = '<div style="text-align:center;padding:20px;color:var(--t3)">Inga timmar inlagda</div>'; return; }
+  var html = '';
+  hs.forEach(function(r) {
+    var hEx = r.hrs * c.rate;
+    var bilEx = (r.bil_mil || 0) * c.milRate + (r.bil_amount || 0);
+    var totalEx = hEx + bilEx;
+    var meta = [r.who, r.what].filter(Boolean).join(' / ');
+    var bilTxt = '';
+    if (r.bil_mil > 0) { bilTxt += r.bil_mil + ' mil'; }
+    if (r.bil_amount > 0) { bilTxt += (bilTxt ? ' + ' : '') + fmt(r.bil_amount) + ' kr'; }
+    html += '<div class="entry ' + (r.invoiced ? 'faded' : '') + '">'
+      + '<div class="entry-body">'
+      + '<div class="entry-title">' + fmtD(r.date) + '</div>'
+      + (meta ? '<div class="entry-sub">' + meta + '</div>' : '')
+      + '<div class="entry-tags">'
+      + '<span class="tag ' + (r.type === 'arbete' ? 'tag-blue' : 'tag-orange') + '">' + (r.type === 'arbete' ? 'ROT' : 'Ovrigt') + '</span>'
+      + (bilTxt ? '<span class="tag tag-orange">Bil: ' + bilTxt + '</span>' : '')
+      + '<span class="tag ' + (r.invoiced ? 'tag-green' : 'tag-gold') + '">' + (r.invoiced ? 'Fakturerat' : 'Ej fakturerat') + '</span>'
+      + '</div></div>'
+      + '<div class="entry-right">'
+      + '<div class="entry-amt">' + r.hrs + ' h' + (bilEx > 0 ? ' + bil' : '') + '</div>'
+      + '<div class="entry-sub2">' + sv(totalEx, c.vp) + '</div>'
+      + '</div>'
+      + entryBtns('editH', r.id, 'togH', r.id, r.invoiced, 'delH', r.id, null)
+      + '</div>';
+  });
+  var bilOnHours = p.hours.reduce(function(a, r) { return a + (r.bil_mil || 0) * c.milRate + (r.bil_amount || 0); }, 0);
+  html += '<div class="sec-total"><span class="sec-total-lbl">Totalt</span><span class="sec-total-val">' + c.th + ' h / ' + sv(c.hEx + bilOnHours, c.vp) + '</span></div>';
+  document.getElementById('hours-list').innerHTML = html;
+}
+
+function renderUE(p, c) {
+  var us = p.ue.slice().sort(function(a, b) { return (a.date || '').localeCompare(b.date || ''); });
+  if (!us.length) { document.getElementById('ue-list').innerHTML = '<div style="text-align:center;padding:20px;color:var(--t3)">Inga UE-fakturor</div>'; return; }
+  var html = '';
+  var unpaidTot = 0;
+  us.forEach(function(s) {
+    var aEx = mkp(s.arbete || 0, c.mU);
+    var mEx = mkp(s.material || 0, c.mU);
+    var bEx2 = s.bil || 0;
+    var tot = aEx + mEx + bEx2;
+    if (!s.paid) { unpaidTot += (s.arbete || 0) + (s.material || 0) + (s.bil || 0); }
+    var parts = '';
+    if (s.arbete > 0) { parts += '<span class="tag tag-blue">Arb. ex ' + fmt(aEx) + '</span>'; }
+    if (s.material > 0) { parts += '<span class="tag tag-orange">Mat. ex ' + fmt(mEx) + '</span>'; }
+    if (s.bil > 0) { parts += '<span class="tag tag-teal">Bil ex ' + fmt(bEx2) + '</span>'; }
+    var extra = '<button class="ebtn" onclick="togPU(' + s.id + ')">' + (s.paid ? 'Ej bet.' : 'Betald') + '</button>';
+    html += '<div class="entry ' + (s.invoiced ? 'faded' : '') + ' ' + (!s.paid ? 'unpaid' : '') + '">'
+      + '<div class="entry-body"><div class="entry-title">' + s.name + '</div>'
+      + '<div class="entry-sub">' + [fmtD(s.date), s.desc].filter(Boolean).join(' / ') + '</div>'
+      + '<div class="entry-tags">' + parts
+      + '<span class="tag ' + (s.invoiced ? 'tag-green' : 'tag-gold') + '">' + (s.invoiced ? 'Fakt.' : 'Ej fakt.') + '</span>'
+      + '<span class="tag ' + (s.paid ? 'tag-green' : 'tag-red') + '">' + (s.paid ? 'Betald' : 'Obetald') + '</span>'
+      + '</div></div>'
+      + '<div class="entry-right"><div class="entry-amt">' + sv(tot, c.vp) + '</div><div class="entry-sub2">' + fmt(tot) + ' ex</div></div>'
+      + entryBtns('editU', s.id, 'togU', s.id, s.invoiced, 'delU', s.id, extra)
+      + '</div>';
+  });
+  html += '<div class="sec-total"><span class="sec-total-lbl">Totalt</span><span class="sec-total-val">' + sv(c.uEx, c.vp) + '</span></div>';
+  if (unpaidTot > 0) { html += '<div style="text-align:right;font-size:12px;color:var(--red);margin-top:4px">Utestende till UE: ' + fmt(unpaidTot) + ' ex</div>'; }
+  document.getElementById('ue-list').innerHTML = html;
+}
+
+function renderMat(p, c) {
+  var ms = p.material.slice().sort(function(a, b) { return (a.date || '').localeCompare(b.date || ''); });
+  if (!ms.length) { document.getElementById('mat-list').innerHTML = '<div style="padding:8px 0 14px;color:var(--t3);font-size:14px">Inga material</div>'; return; }
+  var html = '';
+  ms.forEach(function(m) {
+    var ex = mkp(m.cost, c.mM);
+    html += '<div class="entry ' + (m.invoiced ? 'faded' : '') + '">'
+      + '<div class="entry-body"><div class="entry-title">' + m.desc + '</div>'
+      + '<div class="entry-sub">' + [fmtD(m.date), m.supplier].filter(Boolean).join(' / ') + '</div>'
+      + '<div class="entry-tags"><span class="tag ' + (m.invoiced ? 'tag-green' : 'tag-gold') + '">' + (m.invoiced ? 'Fakturerat' : 'Ej fakturerat') + '</span></div></div>'
+      + '<div class="entry-right"><div class="entry-amt">' + sv(ex, c.vp) + '</div><div class="entry-sub2">' + fmt(m.cost) + ' inkop</div></div>'
+      + entryBtns('editM', m.id, 'togM', m.id, m.invoiced, 'delM', m.id, null)
+      + '</div>';
+  });
+  html += '<div class="sec-total" style="margin-bottom:8px"><span class="sec-total-lbl">Totalt</span><span class="sec-total-val">' + sv(c.mEx, c.vp) + '</span></div>';
+  document.getElementById('mat-list').innerHTML = html;
+}
+
+function bilRowHtml(b, c, showBtns) {
+  var milAmt = (b.mil || 0) * c.milRate;
+  var total = milAmt + (b.amount || 0);
+  var parts = [];
+  if (b.mil > 0) { parts.push(b.mil + ' mil (' + fmt(milAmt) + ')'); }
+  if (b.amount > 0) { parts.push(b.desc === 'Servicebil' ? 'Servicebil ' + fmt(b.amount) : 'Fast ' + fmt(b.amount)); }
+  var desc = b.desc && b.desc !== 'Servicebil' ? b.desc : '';
+  var isService = b.desc === 'Servicebil';
+  return '<div class="entry ' + (b.invoiced ? 'faded' : '') + '">'
+    + '<div style="width:32px;height:32px;border-radius:8px;background:' + (isService ? 'rgba(90,200,250,.12)' : 'rgba(255,149,0,.12)') + ';display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px">'
+    + '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="' + (isService ? 'var(--teal)' : 'var(--orange)') + '" stroke-width="2" stroke-linecap="round"><path d="M5 17H3a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v9a2 2 0 0 1-2 2h-2"/><circle cx="7.5" cy="17.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg>'
+    + '</div>'
+    + '<div class="entry-body"><div class="entry-title">' + fmtD(b.date) + (isService ? ' – Servicebil' : (desc ? ' – ' + desc : '')) + '</div>'
+    + (parts.length ? '<div class="entry-sub">' + parts.join(' + ') + '</div>' : '')
+    + '<div class="entry-tags"><span class="tag ' + (b.invoiced ? 'tag-green' : 'tag-gold') + '">' + (b.invoiced ? 'Fakturerat' : 'Ej fakturerat') + '</span>'
+    + (isService ? '<span class="tag tag-teal">Servicebil</span>' : '<span class="tag tag-orange">Korning</span>')
+    + '</div></div>'
+    + '<div class="entry-right"><div class="entry-amt">' + fmt(total) + '</div><div class="entry-sub2">ex moms</div></div>'
+    + (showBtns ? entryBtns('editB', b.id, 'togB', b.id, b.invoiced, 'delB', b.id, null) : '')
+    + '</div>';
+}
+
+function renderBil(p, c) {
+  var bs = (p.bil || []).slice().sort(function(a, b2) { return (a.date || '').localeCompare(b2.date || ''); });
+  var el = document.getElementById('bil-list');
+  if (!bs.length && c.sbilEx === 0) { el.innerHTML = '<div style="padding:8px 0 14px;color:var(--t3);font-size:14px">Inga korningar</div>'; return; }
+  var html = '';
+  bs.forEach(function(b) { html += bilRowHtml(b, c, true); });
+  if (c.sbilEx > 0) {
+    html += '<div class="entry">'
+      + '<div style="width:32px;height:32px;border-radius:8px;background:rgba(90,200,250,.12);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px">'
+      + '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--teal)" stroke-width="2" stroke-linecap="round"><path d="M5 17H3a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v9a2 2 0 0 1-2 2h-2"/><circle cx="7.5" cy="17.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg>'
+      + '</div>'
+      + '<div class="entry-body"><div class="entry-title">Servicebil (automatisk)</div>'
+      + '<div class="entry-sub">' + allDaysCount(p) + ' dagar x ' + fmt(c.sbilRate) + ' kr/dag</div>'
+      + '<div class="entry-tags"><span class="tag tag-teal">Servicebil</span></div></div>'
+      + '<div class="entry-right"><div class="entry-amt">' + fmt(c.sbilEx) + '</div><div class="entry-sub2">ex moms</div></div>'
+      + '</div>';
+  }
+  html += '<div class="sec-total" style="margin-bottom:8px"><span class="sec-total-lbl">Totalt</span><span class="sec-total-val">' + sv(c.bEx, c.vp) + '</span></div>';
+  el.innerHTML = html;
+}
+
+function renderBilRecent() {
+  var sec = document.getElementById('bil-recent-sec');
+  var list = document.getElementById('bil-recent-list');
+  if (!sec || !list) { return; }
+  if (!st.cid || !getP()) { sec.classList.add('hidden'); return; }
+  var p = getP();
+  var c = calc(p);
+  var recent = (p.bil || []).slice().sort(function(a, b) { return b.date.localeCompare(a.date); }).slice(0, 4);
+  if (!recent.length) { sec.classList.add('hidden'); return; }
+  sec.classList.remove('hidden');
+  list.innerHTML = recent.map(function(b) { return bilRowHtml(b, c, true); }).join('');
+}
+
+function allDaysCount(p) {
+  var dates = [];
+  p.hours.forEach(function(r) { if (r.date && dates.indexOf(r.date) === -1) { dates.push(r.date); } });
+  (p.bil || []).forEach(function(r) { if (r.date && dates.indexOf(r.date) === -1) { dates.push(r.date); } });
+  p.material.forEach(function(r) { if (r.date && dates.indexOf(r.date) === -1) { dates.push(r.date); } });
+  return dates.length;
+}
+
+function togH(id) { var p=getP(); p.hours=p.hours.map(function(r){return r.id===id?Object.assign({},r,{invoiced:!r.invoiced}):r;}); saveDB(); renderDetail(); renderRecent(); }
+function togU(id) { var p=getP(); p.ue=p.ue.map(function(r){return r.id===id?Object.assign({},r,{invoiced:!r.invoiced}):r;}); saveDB(); renderDetail(); }
+function togM(id) { var p=getP(); p.material=p.material.map(function(r){return r.id===id?Object.assign({},r,{invoiced:!r.invoiced}):r;}); saveDB(); renderDetail(); }
+function togB(id) { var p=getP(); p.bil=p.bil.map(function(r){return r.id===id?Object.assign({},r,{invoiced:!r.invoiced}):r;}); saveDB(); renderDetail(); renderBilRecent(); }
+function togPU(id) { var p=getP(); p.ue=p.ue.map(function(r){return r.id===id?Object.assign({},r,{paid:!r.paid}):r;}); saveDB(); renderDetail(); }
+function delH(id) { if(!confirm('Ta bort?')){return;} var p=getP(); p.hours=p.hours.filter(function(r){return r.id!==id;}); saveDB(); renderDetail(); renderRecent(); }
+function delU(id) { if(!confirm('Ta bort?')){return;} var p=getP(); p.ue=p.ue.filter(function(r){return r.id!==id;}); saveDB(); renderDetail(); }
+function delM(id) { if(!confirm('Ta bort?')){return;} var p=getP(); p.material=p.material.filter(function(r){return r.id!==id;}); saveDB(); renderDetail(); }
+function delB(id) { if(!confirm('Ta bort?')){return;} var p=getP(); p.bil=p.bil.filter(function(r){return r.id!==id;}); saveDB(); renderDetail(); renderBilRecent(); }
+
+function markAllInvoiced() {
+  var p=getPS(); if(!p){alert('Valj ett projekt');return;} if(!confirm('Markera allt fakturerat?')){return;}
+  p.hours=p.hours.map(function(r){return Object.assign({},r,{invoiced:true});});
+  p.ue=p.ue.map(function(r){return Object.assign({},r,{invoiced:true});});
+  p.material=p.material.map(function(r){return Object.assign({},r,{invoiced:true});});
+  p.bil=p.bil.map(function(r){return Object.assign({},r,{invoiced:true});});
+  saveDB(); renderSend(); if(st.cid===st.scid){renderDetail();}
+}
+
+function updateUPrev() {
+  var a=parseFloat(document.getElementById('u-arb').value)||0;
+  var m=parseFloat(document.getElementById('u-mat').value)||0;
+  var b=parseFloat(document.getElementById('u-bil').value)||0;
+  document.getElementById('u-prev').textContent=fmt(a+m+b);
+}
+
+function updateHBilPrev() {
+  var p = getP();
+  var milRate = p ? (p.cfg.milrate || 25) : 25;
+  var vp = p ? (p.cfg.vat || 0) : 0;
+  var mil = parseFloat(document.getElementById('h-bil-mil').value) || 0;
+  var amt = parseFloat(document.getElementById('h-bil-amt').value) || 0;
+  var totalEx = mil * milRate + amt;
+  var el = document.getElementById('h-bil-prev');
+  if (!el) { return; }
+  if (totalEx > 0) {
+    var txt = '';
+    if (mil > 0) { txt += mil + ' mil x ' + milRate + ' = ' + fmt(mil * milRate) + ' ex'; }
+    if (amt > 0) { txt += (txt ? ' + ' : '') + fmt(amt) + ' ex'; }
+    if (vp > 0) { txt += ' = ' + fmt(totalEx * (1 + vp / 100)) + ' ink moms'; }
+    el.textContent = txt;
+  } else { el.textContent = ''; }
+}
+
+function openAddH() {
+  document.getElementById('h-edit-id').value = '';
+  document.getElementById('sh-h-title').textContent = 'Lagg till timmar';
+  document.getElementById('h-save-btn').textContent = 'Lagg till';
+  document.getElementById('h-date').value = today();
+  document.getElementById('h-hrs').value = '';
+  var lastWho = '';
+  var p2 = getP();
+  if (p2 && p2.hours.length) { lastWho = p2.hours[p2.hours.length - 1].who || ''; }
+  document.getElementById('h-who').value = lastWho;
+  document.getElementById('h-what').value = '';
+  document.getElementById('h-type').value = 'arbete';
+  document.getElementById('h-err').textContent = '';
+  document.getElementById('h-bil-mil').value = '';
+  document.getElementById('h-bil-amt').value = '';
+  document.getElementById('h-bil-prev').textContent = '';
+  // Pre-fill with servicebil suggestion
+  var p = getP();
+  if (p && p.cfg.sbil > 0) {
+    document.getElementById('h-bil-amt').value = p.cfg.sbil;
+    updateHBilPrev();
+  }
+  openSheet('sh-h');
+}
+
+function saveH() {
+  var p=getP(); var err=document.getElementById('h-err');
+  var eid=document.getElementById('h-edit-id').value;
+  var date=document.getElementById('h-date').value;
+  var hrsV=document.getElementById('h-hrs').value;
+  if(!date){err.textContent='Ange datum';return;}
+  var h=parseFloat(hrsV);
+  if(!hrsV||isNaN(h)||h<=0){err.textContent='Ange timmar';return;}
+  err.textContent='';
+  var bilMil = parseFloat(document.getElementById('h-bil-mil').value) || 0;
+  var bilAmt = parseFloat(document.getElementById('h-bil-amt').value) || 0;
+  var row={date:date,hrs:h,who:document.getElementById('h-who').value.trim(),what:document.getElementById('h-what').value.trim(),type:document.getElementById('h-type').value,bil_mil:bilMil,bil_amount:bilAmt};
+  if(eid){p.hours=p.hours.map(function(r){return r.id===parseInt(eid)?Object.assign({},r,row):r;});}
+  else{p.hours.push(Object.assign({id:Date.now(),invoiced:false},row));}
+  saveDB(); renderDetail(); renderRecent(); closeSheet();
+}
+
+function saveU() {
+  var p=getP(); var err=document.getElementById('u-err');
+  var eid=document.getElementById('u-edit-id').value;
+  var name=document.getElementById('u-name').value.trim();
+  if(!name){err.textContent='Ange namn';return;}
+  var arb=parseFloat(document.getElementById('u-arb').value)||0;
+  var mat=parseFloat(document.getElementById('u-mat').value)||0;
+  var bil=parseFloat(document.getElementById('u-bil').value)||0;
+  if(!arb&&!mat&&!bil){err.textContent='Ange minst ett belopp';return;}
+  err.textContent='';
+  var row={date:document.getElementById('u-date').value,name:name,desc:document.getElementById('u-desc').value.trim(),arbete:arb,material:mat,bil:bil,paid:document.getElementById('u-paid').value==='1'};
+  if(eid){p.ue=p.ue.map(function(r){return r.id===parseInt(eid)?Object.assign({},r,row):r;});}
+  else{p.ue.push(Object.assign({id:Date.now(),invoiced:false},row));}
+  saveDB(); renderDetail(); closeSheet();
+}
+
+function saveM() {
+  var p=getP(); var err=document.getElementById('m-err');
+  var eid=document.getElementById('m-edit-id').value;
+  var desc=document.getElementById('m-desc').value.trim();
+  if(!desc){err.textContent='Ange beskrivning';return;}
+  var costInk=parseFloat(document.getElementById('m-cost').value);
+  if(!costInk||isNaN(costInk)||costInk<=0){err.textContent='Ange kostnad';return;}
+  err.textContent='';
+  // Convert from ink moms to ex moms for storage
+  var vp = p.cfg.vat || 0;
+  var costEx = vp > 0 ? costInk / (1 + vp / 100) : costInk;
+  var row={date:document.getElementById('m-date').value,supplier:document.getElementById('m-supplier').value.trim(),desc:desc,cost:Math.round(costEx)};
+  if(eid){p.material=p.material.map(function(r){return r.id===parseInt(eid)?Object.assign({},r,row):r;});}
+  else{p.material.push(Object.assign({id:Date.now(),invoiced:false},row));}
+  saveDB(); renderDetail(); closeSheet();
+}
+
+function saveB() {
+  var p=getP(); var err=document.getElementById('b-err');
+  var eid=document.getElementById('b-edit-id').value;
+  var date=document.getElementById('b-date').value;
+  if(!date){err.textContent='Ange datum';return;}
+  var mil=parseFloat(document.getElementById('b-mil').value)||0;
+  var amount=parseFloat(document.getElementById('b-amount').value)||0;
+  if(!mil&&!amount){err.textContent='Ange mil eller belopp';return;}
+  err.textContent='';
+  var row={date:date,mil:mil,amount:amount,desc:document.getElementById('b-desc').value.trim()};
+  if(eid){p.bil=p.bil.map(function(r){return r.id===parseInt(eid)?Object.assign({},r,row):r;});}
+  else{p.bil.push(Object.assign({id:Date.now(),invoiced:false},row));}
+  saveDB(); renderDetail(); closeSheet();
+}
+
+function editH(id) {
+  var p=getP(); var r=p.hours.find(function(x){return x.id===id;}); if(!r){return;}
+  document.getElementById('h-edit-id').value=id;
+  document.getElementById('sh-h-title').textContent='Andra timmar';
+  document.getElementById('h-save-btn').textContent='Spara andring';
+  document.getElementById('h-date').value=r.date;
+  document.getElementById('h-hrs').value=r.hrs;
+  document.getElementById('h-who').value=r.who||'';
+  document.getElementById('h-what').value=r.what||'';
+  document.getElementById('h-type').value=r.type;
+  document.getElementById('h-bil-mil').value=r.bil_mil||'';
+  document.getElementById('h-bil-amt').value=r.bil_amount||'';
+  document.getElementById('h-err').textContent='';
+  updateHBilPrev();
+  openSheet('sh-h');
+}
+function editU(id) {
+  var p=getP(); var r=p.ue.find(function(x){return x.id===id;}); if(!r){return;}
+  document.getElementById('u-edit-id').value=id;
+  document.getElementById('sh-u-title').textContent='Andra UE-faktura';
+  document.getElementById('u-save-btn').textContent='Spara andring';
+  document.getElementById('u-date').value=r.date||'';
+  document.getElementById('u-name').value=r.name;
+  document.getElementById('u-desc').value=r.desc||'';
+  document.getElementById('u-arb').value=r.arbete||'';
+  document.getElementById('u-mat').value=r.material||'';
+  document.getElementById('u-bil').value=r.bil||'';
+  document.getElementById('u-paid').value=r.paid?'1':'0';
+  document.getElementById('u-err').textContent='';
+  updateUPrev();
+  openSheet('sh-u');
+}
+function editM(id) {
+  var p=getP(); var r=p.material.find(function(x){return x.id===id;}); if(!r){return;}
+  document.getElementById('m-edit-id').value=id;
+  document.getElementById('sh-m-title').textContent='Andra material';
+  document.getElementById('m-save-btn').textContent='Spara andring';
+  document.getElementById('m-date').value=r.date||'';
+  document.getElementById('m-supplier').value=r.supplier||'';
+  document.getElementById('m-desc').value=r.desc;
+  // Show ink moms value for editing
+  var vp = p.cfg.vat || 0;
+  var costInk = vp > 0 ? Math.round(r.cost * (1 + vp / 100)) : r.cost;
+  document.getElementById('m-cost').value=costInk;
+  document.getElementById('m-err').textContent='';
+  openSheet('sh-m');
+}
+function editB(id) {
+  var p=getP(); var r=p.bil.find(function(x){return x.id===id;}); if(!r){return;}
+  document.getElementById('b-edit-id').value=id;
+  document.getElementById('sh-b-title').textContent='Andra korning';
+  document.getElementById('b-save-btn').textContent='Spara andring';
+  document.getElementById('b-date').value=r.date;
+  document.getElementById('b-mil').value=r.mil||'';
+  document.getElementById('b-amount').value=r.amount||'';
+  document.getElementById('b-desc').value=r.desc||'';
+  document.getElementById('b-err').textContent='';
+  updateBilPrev();
+  openSheet('sh-b');
+}
+
+function renderSend() {
+  var p=getPS();
+  var warn = document.getElementById('send-warn');
+  if (!p) {
+    document.getElementById('send-inv').textContent='-';
+    document.getElementById('send-pend').textContent='-';
+    if (warn) { warn.classList.add('hidden'); }
+    return;
+  }
+  var c = calc(p);
+  document.getElementById('send-inv').textContent=fmt(c.iEx)+' ex';
+  document.getElementById('send-pend').textContent=fmt(c.gEx-c.iEx)+' ex';
+  // Check for unpaid UE
+  var unpaid = p.ue.filter(function(s){return !s.paid;});
+  if (warn) {
+    if (unpaid.length > 0) {
+      var tot = unpaid.reduce(function(a,s){return a+(s.arbete||0)+(s.material||0)+(s.bil||0);},0);
+      warn.classList.remove('hidden');
+      warn.textContent = unpaid.length + ' obetald(a) UE-faktura(or) - totalt ' + fmt(tot) + ' ex att betala';
+    } else {
+      warn.classList.add('hidden');
+    }
+  }
+}
+
+function buildRepData(p, c, type) {
+  var fi=function(r){return type==='all'||(type==='pending'?!r.invoiced:r.invoiced);};
+  var uH=p.hours.filter(fi); var uU=p.ue.filter(fi); var uM=p.material.filter(fi); var uB=(p.bil||[]).filter(fi);
+  if(!uH.length&&!uU.length&&!uM.length&&!uB.length){return null;}
+  var hEx=uH.reduce(function(a,r){return a+r.hrs*c.rate;},0);
+  var uAEx=mkp(uU.reduce(function(a,r){return a+(r.arbete||0);},0),c.mU);
+  var uEx=uAEx+mkp(uU.reduce(function(a,r){return a+(r.material||0);},0),c.mU)+uU.reduce(function(a,r){return a+(r.bil||0);},0);
+  var mEx=mkp(uM.reduce(function(a,r){return a+r.cost;},0),c.mM);
+  var bEx=uB.reduce(function(a,r){return a+(r.mil||0)*c.milRate+(r.amount||0);},0);
+  var tEx=hEx+uEx+mEx+bEx; var tInk=vat(tEx,c.vp);
+  var rw=vat(uH.filter(function(r){return r.type==='arbete';}).reduce(function(a,r){return a+r.hrs*c.rate;},0),c.vp)+vat(uAEx,c.vp);
+  var rc=rw*0.3; var r1r=rc*(p.cfg.rot1||0)/100; var r2r=rc*(p.cfg.rot2||0)/100;
+  var m1=p.cfg.rotMax1!=null?p.cfg.rotMax1:Infinity; var m2=p.cfg.rotMax2!=null?p.cfg.rotMax2:Infinity;
+  var r1=Math.min(r1r,m1); var r2=Math.min(r2r,m2); var rA=r1+r2;
+  return{uH:uH,uU:uU,uM:uM,uB:uB,hEx:hEx,uEx:uEx,mEx:mEx,bEx:bEx,tEx:tEx,tInk:tInk,rw:rw,rc:rc,r1:r1,r2:r2,rA:rA};
+}
+
+function doReport(type) {
+  var p=getPS(); if(!p){alert('Valj ett projekt');return;}
+  var c=calc(p); var rd=buildRepData(p,c,type);
+  var msgs={all:'Inga rader',pending:'Allt ar fakturerat',invoiced:'Inget fakturerat'};
+  if(!rd){alert(msgs[type]);return;}
+  st.rep={p:p,c:c,rd:rd,type:type}; st.cid=st.scid;
+  var SL=function(ex){return st.vat==='ink'&&c.vp>0?fmt(vat(ex,c.vp)):fmt(ex);};
+  var mkRow=function(a,b,v){return '<div class="list-row" style="cursor:default"><div class="row-lbl">'+a+(b?'<div class="row-sub">'+b+'</div>':'')+' </div><div class="row-val" style="font-size:15px;font-weight:600">'+v+'</div></div>';};
+  var html='<div class="card" style="margin-bottom:10px"><div class="list-row" style="cursor:default"><div><div style="font-size:18px;font-weight:700">'+p.name+'</div><div style="font-size:13px;color:var(--t2);margin-top:2px">'+(p.address||p.client||'')+' / '+new Date().toLocaleDateString('sv-SE')+'</div></div></div></div>';
+  if(rd.uH.length){
+    html+='<div class="sec-title">Timmar</div><div class="card" style="margin-bottom:4px">';
+    rd.uH.slice().sort(function(a,b){return a.date.localeCompare(b.date);}).forEach(function(r){html+=mkRow(fmtDL(r.date),[r.who,r.what].filter(Boolean).join(' / ')+' / '+r.hrs+'h / '+(r.type==='arbete'?'ROT':'Ovrigt'),SL(r.hrs*c.rate));});
+    html+='</div><div style="text-align:right;font-size:13px;color:var(--t2);margin-bottom:14px">Delsumma: '+SL(rd.hEx)+'</div>';
+  }
+  if(rd.uU.length){
+    html+='<div class="sec-title">Underentreprenorer</div><div class="card" style="margin-bottom:4px">';
+    rd.uU.slice().sort(function(a,b){return (a.date||'').localeCompare(b.date||'');}).forEach(function(s){var a2=mkp(s.arbete||0,c.mU),m2=mkp(s.material||0,c.mU),b2=s.bil||0; var sub=[fmtDL(s.date),s.desc].filter(Boolean).join(' / '); if(s.arbete>0){sub+=' / Arb.'+fmt(a2);} if(s.material>0){sub+=' / Mat.'+fmt(m2);} if(s.bil>0){sub+=' / Bil '+fmt(b2);} html+=mkRow(s.name,sub,SL(a2+m2+b2));});
+    html+='</div><div style="text-align:right;font-size:13px;color:var(--t2);margin-bottom:14px">Delsumma: '+SL(rd.uEx)+'</div>';
+  }
+  if(rd.uM.length){
+    html+='<div class="sec-title">Material</div><div class="card" style="margin-bottom:4px">';
+    rd.uM.slice().sort(function(a,b){return (a.date||'').localeCompare(b.date||'');}).forEach(function(m){html+=mkRow(m.desc,[fmtDL(m.date),m.supplier].filter(Boolean).join(' / '),SL(mkp(m.cost,c.mM)));});
+    html+='</div><div style="text-align:right;font-size:13px;color:var(--t2);margin-bottom:14px">Delsumma: '+SL(rd.mEx)+'</div>';
+  }
+  if(rd.uB.length){
+    html+='<div class="sec-title">Bilersattning</div><div class="card" style="margin-bottom:4px">';
+    rd.uB.slice().sort(function(a,b){return (a.date||'').localeCompare(b.date||'');}).forEach(function(b){var milAmt=(b.mil||0)*c.milRate; var tot=milAmt+(b.amount||0); var sub=fmtDL(b.date); if(b.mil>0){sub+=' / '+b.mil+' mil';} if(b.desc){sub+=' / '+b.desc;} html+=mkRow(sub,'',fmt(tot));});
+    html+='</div><div style="text-align:right;font-size:13px;color:var(--t2);margin-bottom:14px">Delsumma: '+SL(rd.bEx)+'</div>';
+  }
+  html+='<div class="card">'+mkRow('Totalt ex moms','',fmt(rd.tEx))+(c.vp>0?mkRow('Moms '+c.vp+'%','',fmt(rd.tInk-rd.tEx))+mkRow('Ink moms','',fmt(rd.tInk)):'')+(rd.rA>0?mkRow('ROT-avdrag (ink moms)',(p.cfg.pnr1?p.cfg.pnr1+': '+fmt(rd.r1):'')+(p.cfg.pnr2?' / '+p.cfg.pnr2+': '+fmt(rd.r2):''),'-'+fmt(rd.rA)):'')+
+  '<div class="list-row" style="cursor:default;background:rgba(48,209,88,0.07)"><div style="font-size:16px;font-weight:700">Ni betalar</div><div style="font-size:24px;font-weight:800;color:var(--green)">'+fmt(rd.tInk-rd.rA)+'</div></div></div>';
+  document.getElementById('rep-title').textContent={all:'Hela projektet',pending:'Att fakturera',invoiced:'Fakturerat'}[type];
+  document.getElementById('rep-body').innerHTML=html;
+  showPage('page-report');
+}
+
+function mailReport() {
+  if (!st.rep) { return; }
+  var p = st.rep.p; var c = st.rep.c; var rd = st.rep.rd; var type = st.rep.type;
+  var vp = c.vp;
+  var sep = '============================================';
+  var lin = '--------------------------------------------';
+  var NL = '\n';
+  var lines = [];
+  lines.push('GERTSSON BYGG & DESIGN AB');
+  lines.push(sep);
+  lines.push('Projekt: ' + p.name);
+  if (p.address) { lines.push('Adress:  ' + p.address); }
+  if (p.client) { lines.push('Kund:    ' + p.client); }
+  lines.push('Datum:   ' + new Date().toLocaleDateString('sv-SE'));
+  lines.push(sep);
+  lines.push('');
+
+  // TIMMAR
+  if (rd.uH.length) {
+    lines.push('TIMMAR');
+    lines.push(lin);
+    var hTotEx = 0; var hBilTotEx = 0;
+    rd.uH.slice().sort(function(a, b) { return a.date.localeCompare(b.date); }).forEach(function(r) {
+      var hEx = r.hrs * c.rate;
+      var bilEx = (r.bil_mil || 0) * c.milRate + (r.bil_amount || 0);
+      hTotEx += hEx; hBilTotEx += bilEx;
+      var who = r.who ? ' (' + r.who + ')' : '';
+      var what = r.what ? ' - ' + r.what : '';
+      lines.push(fmtDL(r.date) + who + what);
+      var hLine = '  Arbete: ' + r.hrs + 'h x ' + fmt(c.rate) + '/h = ' + fmt(hEx) + ' ex';
+      if (vp > 0) { hLine += ' / ' + fmt(hEx * (1 + vp / 100)) + ' ink'; }
+      hLine += ' (' + (r.type === 'arbete' ? 'ROT' : 'Ovrigt') + ')';
+      lines.push(hLine);
+      if (bilEx > 0) {
+        var bLine = '  Korning: ';
+        if (r.bil_mil > 0) { bLine += r.bil_mil + ' mil x ' + c.milRate + ' kr/mil = ' + fmt(r.bil_mil * c.milRate) + ' ex'; }
+        if (r.bil_amount > 0) { bLine += (r.bil_mil > 0 ? ' + ' : '') + 'fast ' + fmt(r.bil_amount) + ' ex'; }
+        bLine += ' = ' + fmt(bilEx) + ' ex';
+        if (vp > 0) { bLine += ' / ' + fmt(bilEx * (1 + vp / 100)) + ' ink'; }
+        lines.push(bLine);
+      }
+      lines.push('');
+    });
+    var hSumLine = 'Summa timmar: ' + fmt(hTotEx) + ' ex';
+    if (vp > 0) { hSumLine += ' / ' + fmt(hTotEx * (1 + vp / 100)) + ' ink moms'; }
+    lines.push(hSumLine);
+    if (hBilTotEx > 0) {
+      var bSumLine = 'Summa korning: ' + fmt(hBilTotEx) + ' ex';
+      if (vp > 0) { bSumLine += ' / ' + fmt(hBilTotEx * (1 + vp / 100)) + ' ink moms'; }
+      lines.push(bSumLine);
+    }
+    lines.push('');
+  }
+
+  // UE
+  if (rd.uU.length) {
+    lines.push('UNDERENTREPRENORER');
+    lines.push(lin);
+    rd.uU.slice().sort(function(a, b) { return (a.date || '').localeCompare(b.date || ''); }).forEach(function(s) {
+      var a2 = mkp(s.arbete || 0, c.mU);
+      var m2 = mkp(s.material || 0, c.mU);
+      var b2 = s.bil || 0;
+      var tot = a2 + m2 + b2;
+      lines.push(fmtDL(s.date) + ' - ' + s.name + (s.desc ? ' (' + s.desc + ')' : ''));
+      if (a2 > 0) { lines.push('  Arbete (ROT):  ' + fmt(a2) + ' ex moms'); }
+      if (m2 > 0) { lines.push('  Material:      ' + fmt(m2) + ' ex moms'); }
+      if (b2 > 0) { lines.push('  Bilersattning: ' + fmt(b2) + ' ex moms'); }
+      var tLine = '  Totalt: ' + fmt(tot) + ' ex';
+      if (vp > 0) { tLine += ' / ' + fmt(tot * (1 + vp / 100)) + ' ink'; }
+      lines.push(tLine);
+      lines.push('');
+    });
+    var uSumLine = 'Summa UE: ' + fmt(rd.uEx) + ' ex';
+    if (vp > 0) { uSumLine += ' / ' + fmt(rd.uEx * (1 + vp / 100)) + ' ink'; }
+    lines.push(uSumLine);
+    lines.push('');
+  }
+
+  // MATERIAL
+  if (rd.uM.length) {
+    lines.push('MATERIAL');
+    lines.push(lin);
+    rd.uM.slice().sort(function(a, b) { return (a.date || '').localeCompare(b.date || ''); }).forEach(function(m) {
+      var exCost = m.cost;
+      var inkCost = vp > 0 ? exCost * (1 + vp / 100) : exCost;
+      var withMkpEx = mkp(exCost, c.mM);
+      var withMkpInk = vp > 0 ? withMkpEx * (1 + vp / 100) : withMkpEx;
+      lines.push(fmtDL(m.date) + ' - ' + m.desc + (m.supplier ? ' (' + m.supplier + ')' : ''));
+      lines.push('  Inkop:    ' + fmt(inkCost) + ' ink moms (' + fmt(exCost) + ' ex)');
+      if (c.mM > 0) { lines.push('  Paslag:   ' + c.mM + '%'); }
+      var debLine = '  Debiteras: ' + fmt(withMkpEx) + ' ex';
+      if (vp > 0) { debLine += ' / ' + fmt(withMkpInk) + ' ink'; }
+      lines.push(debLine);
+      lines.push('');
+    });
+    var mSumLine = 'Summa material: ' + fmt(rd.mEx) + ' ex';
+    if (vp > 0) { mSumLine += ' / ' + fmt(rd.mEx * (1 + vp / 100)) + ' ink'; }
+    lines.push(mSumLine);
+    lines.push('');
+  }
+
+  // SEPARAT BIL
+  if (rd.uB.length) {
+    lines.push('BILERSATTNING');
+    lines.push(lin);
+    rd.uB.slice().sort(function(a, b) { return (a.date || '').localeCompare(b.date || ''); }).forEach(function(b) {
+      var milAmt = (b.mil || 0) * c.milRate;
+      var tot = milAmt + (b.amount || 0);
+      lines.push(fmtDL(b.date) + (b.desc ? ' - ' + b.desc : ''));
+      if (b.mil > 0) { lines.push('  ' + b.mil + ' mil x ' + c.milRate + ' kr/mil = ' + fmt(milAmt) + ' ex'); }
+      if (b.amount > 0) { lines.push('  Fast belopp: ' + fmt(b.amount) + ' ex'); }
+      var bLine = '  Totalt: ' + fmt(tot) + ' ex';
+      if (vp > 0) { bLine += ' / ' + fmt(tot * (1 + vp / 100)) + ' ink'; }
+      lines.push(bLine);
+      lines.push('');
+    });
+    var bSumLine2 = 'Summa bil: ' + fmt(rd.bEx) + ' ex';
+    if (vp > 0) { bSumLine2 += ' / ' + fmt(rd.bEx * (1 + vp / 100)) + ' ink'; }
+    lines.push(bSumLine2);
+    lines.push('');
+  }
+
+  // SUMMERING
+  lines.push(sep);
+  lines.push('SUMMERING');
+  lines.push(lin);
+  lines.push('Totalt ex moms:  ' + fmt(rd.tEx));
+  if (vp > 0) {
+    lines.push('Moms ' + vp + '%:         ' + fmt(rd.tInk - rd.tEx));
+    lines.push('Totalt ink moms: ' + fmt(rd.tInk));
+  }
+  if (rd.rA > 0) {
+    lines.push('');
+    lines.push('ROT-AVDRAG (beraknas pa ink moms)');
+    lines.push(lin);
+    lines.push('Arbetskostnad ink moms: ' + fmt(rd.rw));
+    lines.push('ROT 30%:                ' + fmt(rd.rc));
+    if (p.cfg.pnr1) { lines.push(p.cfg.pnr1 + ' (' + (p.cfg.rot1 || 0) + '%): -' + fmt(rd.r1)); }
+    if (p.cfg.pnr2) { lines.push(p.cfg.pnr2 + ' (' + (p.cfg.rot2 || 0) + '%): -' + fmt(rd.r2)); }
+    lines.push('Totalt ROT-avdrag: -' + fmt(rd.rA));
+  }
+  lines.push('');
+  lines.push(sep);
+  lines.push('NI BETALAR: ' + fmt(rd.tInk - rd.rA) + ' ink moms');
+  lines.push(sep);
+  lines.push('');
+  lines.push('Med vanliga halsningar,');
+  lines.push('Gertsson Bygg & Design AB');
+
+  var body = lines.join('\n');
+  var ts = { all: 'Kostnadssammanstallning', pending: 'Att fakturera', invoiced: 'Fakturerat' };
+  window.location.href = 'mailto:' + (p.cfg.email || '') + '?subject=' + encodeURIComponent(ts[type] + ' - ' + p.name) + '&body=' + encodeURIComponent(body);
+}
+
+
+function printReport() {
+  var pw=window.open('','_blank');
+  pw.document.write('<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Rapport</title><style>body{font-family:-apple-system,sans-serif;padding:28px;color:#111;max-width:680px;margin:0 auto}*{box-sizing:border-box}</style></head><body>'+document.getElementById('rep-body').innerHTML+'</body></html>');
+  pw.document.close(); setTimeout(function(){pw.print();},400);
+}
+
+function doPDF() {
+  var p=getPS(); if(!p){alert('Valj ett projekt');return;}
+  var c=calc(p); var rd=buildRepData(p,c,'pending');
+  if(!rd){alert('Allt ar fakturerat!');return;}
+  st.cid=st.scid;
+  var invNr='FAK-'+Date.now().toString().slice(-6);
+  var ds=new Date().toLocaleDateString('sv-SE');
+  var rows='';
+  rd.uH.slice().sort(function(a,b){return a.date.localeCompare(b.date);}).forEach(function(r){var ex=r.hrs*c.rate;rows+='<tr><td>'+fmtDL(r.date)+'<br><small style="color:#666">'+([r.who,r.what].filter(Boolean).join(', ')||'Arbete')+' / '+(r.type==='arbete'?'ROT':'Ovrigt')+'</small></td><td style="text-align:right">'+r.hrs+' h</td><td style="text-align:right">'+fmt(c.rate)+'</td><td style="text-align:right">'+fmt(ex)+'</td></tr>';});
+  rd.uU.slice().sort(function(a,b){return (a.date||'').localeCompare(b.date||'');}).forEach(function(s){var a2=mkp(s.arbete||0,c.mU),m2=mkp(s.material||0,c.mU),b2=s.bil||0;rows+='<tr><td>'+fmtDL(s.date)+'<br><small style="color:#666">'+s.name+(s.desc?' / '+s.desc:'')+(s.arbete>0?' | Arb.'+fmt(a2):'')+(s.material>0?' | Mat.'+fmt(m2):'')+(s.bil>0?' | Bil '+fmt(b2):'')+'</small></td><td style="text-align:right"></td><td style="text-align:right">UE</td><td style="text-align:right">'+fmt(a2+m2+b2)+'</td></tr>';});
+  rd.uM.slice().sort(function(a,b){return (a.date||'').localeCompare(b.date||'');}).forEach(function(m){rows+='<tr><td>'+fmtDL(m.date)+'<br><small style="color:#666">'+m.desc+(m.supplier?' ('+m.supplier+')':'')+'</small></td><td style="text-align:right"></td><td style="text-align:right">Mat.</td><td style="text-align:right">'+fmt(mkp(m.cost,c.mM))+'</td></tr>';});
+  rd.uB.slice().sort(function(a,b){return (a.date||'').localeCompare(b.date||'');}).forEach(function(b){var tot=(b.mil||0)*c.milRate+(b.amount||0);rows+='<tr><td>'+fmtDL(b.date)+'<br><small style="color:#666">'+(b.mil?b.mil+' mil x '+c.milRate+' kr/mil':'')+(b.amount?' fast '+fmt(b.amount):'')+(b.desc?' / '+b.desc:'')+'</small></td><td style="text-align:right"></td><td style="text-align:right">Bil</td><td style="text-align:right">'+fmt(tot)+'</td></tr>';});
+  var rotRows=(p.cfg.pnr1?'<div style="display:flex;justify-content:space-between;padding:2px 0;font-size:12px"><span>'+p.cfg.pnr1+' ('+(p.cfg.rot1||0)+'%)</span><span>'+fmt(rd.r1)+'</span></div>':'')+(p.cfg.pnr2?'<div style="display:flex;justify-content:space-between;padding:2px 0;font-size:12px"><span>'+p.cfg.pnr2+' ('+(p.cfg.rot2||0)+'%)</span><span>'+fmt(rd.r2)+'</span></div>':'');
+  document.getElementById('pdf-content').innerHTML='<div style="background:#fff;color:#111;font-family:-apple-system,sans-serif;padding:24px;border-radius:12px;font-size:13px;line-height:1.6">'
+    +'<div style="font-size:18px;font-weight:800;color:#1a4a1a">Gertsson Bygg &amp; Design AB</div>'
+    +'<div style="font-size:11px;color:#666;margin-bottom:16px">'+(p.cfg.orgnr||'')+'</div>'
+    +'<div style="display:flex;justify-content:space-between;margin-bottom:16px;padding-bottom:14px;border-bottom:2px solid #1a4a1a"><div style="font-size:26px;font-weight:200;color:#1a4a1a">FAKTURA</div><div style="text-align:right;font-size:12px;color:#444;line-height:1.8"><b>'+invNr+'</b><br>'+ds+(p.cfg.orgnr?'<br>'+p.cfg.orgnr:'')+'</div></div>'
+    +'<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px"><div><div style="font-size:9px;letter-spacing:2px;text-transform:uppercase;color:#888;margin-bottom:4px;font-weight:700">Fran</div><div style="font-size:14px;font-weight:700">Gertsson Bygg &amp; Design AB</div></div><div><div style="font-size:9px;letter-spacing:2px;text-transform:uppercase;color:#888;margin-bottom:4px;font-weight:700">Till</div><div style="font-size:14px;font-weight:700">'+(p.client||p.name)+'</div>'+(p.address?'<div style="font-size:11px;color:#555">'+p.address+'</div>':'')+(p.cfg.email?'<div style="font-size:11px;color:#555">'+p.cfg.email+'</div>':'')+'</div></div>'
+    +'<table style="width:100%;border-collapse:collapse;margin-bottom:14px"><thead><tr><th style="background:#f0f5f0;padding:7px 9px;text-align:left;font-size:10px;text-transform:uppercase;color:#444;border-bottom:2px solid #1a4a1a">Beskrivning</th><th style="background:#f0f5f0;padding:7px 9px;text-align:right;font-size:10px;text-transform:uppercase;color:#444;border-bottom:2px solid #1a4a1a">Antal</th><th style="background:#f0f5f0;padding:7px 9px;text-align:right;font-size:10px;text-transform:uppercase;color:#444;border-bottom:2px solid #1a4a1a">A-pris</th><th style="background:#f0f5f0;padding:7px 9px;text-align:right;font-size:10px;text-transform:uppercase;color:#444;border-bottom:2px solid #1a4a1a">Belopp</th></tr></thead><tbody>'+rows+'</tbody></table>'
+    +'<div style="margin-left:auto;width:220px;margin-bottom:14px"><div style="display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px solid #eee;font-size:12px"><span>Ex moms</span><span>'+fmt(rd.tEx)+'</span></div>'+(c.vp>0?'<div style="display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px solid #eee;font-size:12px"><span>Moms '+c.vp+'%</span><span>'+fmt(rd.tInk-rd.tEx)+'</span></div>':'')+'<div style="display:flex;justify-content:space-between;padding:8px 0;border-top:2px solid #1a4a1a;font-size:15px;font-weight:800;color:#1a4a1a"><span>Totalt</span><span>'+fmt(rd.tInk)+'</span></div></div>'
+    +(rd.rA>0?'<div style="background:#f0f8f0;border:1px solid #b0d0b0;border-radius:8px;padding:12px;margin-bottom:14px"><div style="font-weight:700;color:#1a4a1a;margin-bottom:6px">ROT-avdrag (beraknat pa ink moms)</div><div style="display:flex;justify-content:space-between;padding:2px 0;font-size:12px"><span>Arbetskostnad ink moms</span><span>'+fmt(rd.rw)+'</span></div><div style="display:flex;justify-content:space-between;padding:2px 0;font-size:12px"><span>ROT 30%</span><span>'+fmt(rd.rc)+'</span></div>'+rotRows+'<div style="border-top:1px solid #b0d0b0;padding-top:6px;margin-top:5px;font-weight:700"><div style="display:flex;justify-content:space-between;font-size:14px;color:#1a4a1a"><span>Ni betalar efter ROT</span><span>'+fmt(rd.tInk-rd.rA)+'</span></div></div></div>':'')
+    +'<div style="border-top:1px solid #eee;padding-top:10px;font-size:11px;color:#888;text-align:center">Gertsson Bygg &amp; Design AB - Tack for fortroendet!</div></div>';
+  showPage('page-pdf');
+}
+
+
+function exportData() {
+  try {
+    var data = localStorage.getItem(STORE);
+    if (!data) { alert('Ingen data att exportera'); return; }
+    var blob = new Blob([data], { type: 'application/json' });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = url;
+    a.download = 'byggkoll-backup-' + new Date().toISOString().split('T')[0] + '.json';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+  } catch(e) { alert('Export misslyckades: ' + e.message); }
+}
+
+function importData() {
+  var inp = document.createElement('input');
+  inp.type = 'file';
+  inp.accept = '.json';
+  inp.onchange = function(e) {
+    var file = e.target.files[0];
+    if (!file) { return; }
+    var reader = new FileReader();
+    reader.onload = function(ev) {
+      try {
+        var parsed = JSON.parse(ev.target.result);
+        if (!parsed.projects) { alert('Ogiltig backupfil'); return; }
+        if (!confirm('Importera ' + parsed.projects.length + ' projekt? Befintlig data ersatts.')) { return; }
+        localStorage.setItem(STORE, ev.target.result);
+        loadDB();
+        renderProjList();
+        renderSend();
+        renderRecent();
+        alert('Import klar! ' + parsed.projects.length + ' projekt importerade.');
+      } catch(e2) { alert('Import misslyckades: ' + e2.message); }
+    };
+    reader.readAsText(file);
+  };
+  inp.click();
+}
+
+function startApp() {
+  loadDB(); buildNavs();
+  var lp=document.getElementById('page-login');
+  if(lp){lp.style.display='none';lp.classList.remove('active');}
+  updateLogDate();
+  if(db.projects.length){
+    st.cid=db.projects[db.projects.length-1].id; st.scid=st.cid;
+    var p=getP();
+    if(p){
+      document.getElementById('log-pill-name').textContent=p.name;
+      document.getElementById('send-pill-name').textContent=p.name;
+      var gotoBtn2 = document.getElementById('goto-proj-btn');
+      if (gotoBtn2) { gotoBtn2.style.display = 'block'; }
+    }
+    updateSbilHint();
+  }
+  renderRecent(); renderProjList(); renderSend(); renderTodaySummary();
+  showPage('page-log');
+}
+
+if(isLoggedIn()){startApp();}
+</script>
+</body>
+</html>
